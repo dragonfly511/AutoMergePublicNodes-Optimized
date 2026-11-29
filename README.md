@@ -324,17 +324,17 @@ MIT
 
 | 指标 | 数值 |
 | --- | --- |
-| 更新时间 | 2026-11-28 19:48:51 |
+| 更新时间 | 2026-11-29 06:23:41 |
 | 版本 | 2.4.0 |
-| 订阅源 | 86/108 |
-| 原始节点 | 122649 |
-| 去重后 | 58094 |
+| 订阅源 | 87/108 |
+| 原始节点 | 122583 |
+| 去重后 | 58448 |
 | TCP 可达 | 3000 |
-| 真实可用 | 80 |
-| 真测通过率 | 2.7% |
-| Verified 输出 | 80 |
-| Global 输出 | 82 |
-| All 输出 | 58094 |
+| 真实可用 | 66 |
+| 真测通过率 | 2.2% |
+| Verified 输出 | 66 |
+| Global 输出 | 78 |
+| All 输出 | 58448 |
 
 > 输出保护：无。完整报告见 `output/health_report.md`、`output/stats.json`。
 
@@ -342,21 +342,21 @@ MIT
 
 | 评分 | 协议 | 延迟(ms) | 来源 |
 | --- | --- | --- | --- |
-| 77.49 | hysteria2 | 232.7 | dragon |
-| 77.13 | shadowsocks | 234.2 | dragon |
-| 77.1 | shadowsocks | 235.4 | dragon |
-| 77.06 | shadowsocks | 237.0 | dragon |
-| 76.78 | shadowsocks | 246.0 | dragon |
+| 73.7 | vless | 370.9 | dragon |
+| 72.2 | vless | 387.7 | dragon |
+| 71.99 | http | 276.0 | ermaozi |
+| 71.02 | shadowsocks | 267.7 | dragon |
+| 70.57 | vless | 346.2 | dragon |
 
 ### Top 来源质量
 
 | 来源 | 评分 | 测试数 | 建议 |
 | --- | --- | --- | --- |
-| ermaozi | 0.939 | 19 | prefer |
-| dragon | 0.895 | 246 | prefer |
-| mahdibland-V2RayAggregator | 0.335 | 1 | observe |
-| mheidari-all | 0.335 | 1 | observe |
+| ermaozi | 0.983 | 27 | prefer |
+| dragon | 0.842 | 339 | prefer |
+| Surfboard-tg-mixed | 0.335 | 1 | observe |
 | 10ium-ScrapeCategorize-Vless | 0.255 | 0 | observe |
+| MatinGhanbari-all-sub | 0.255 | 0 | observe |
 
 <!-- AUTONODES_STATS_END -->
 
