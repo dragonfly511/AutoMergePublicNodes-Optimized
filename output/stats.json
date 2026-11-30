@@ -1,118 +1,130 @@
 {
   "version": "2.4.0",
-  "timestamp": "2026-11-29 20:12:28",
-  "duration_sec": 393.9,
+  "timestamp": "2026-11-30 07:02:53",
+  "duration_sec": 358.5,
   "degraded_mode": false,
   "stage_durations": {
-    "fetch": 8.6,
-    "geo": 1.4,
-    "tcp": 210.7,
-    "probe": 95.4,
-    "real_test": 23.6,
-    "china_check": 24.0,
+    "fetch": 5.0,
+    "geo": 1.3,
+    "tcp": 206.7,
+    "probe": 69.9,
+    "real_test": 32.5,
+    "china_check": 23.9,
     "write_verified": 0.0,
-    "generate": 30.2
+    "generate": 19.3
   },
   "sources_total": 108,
   "sources_healthy": 87,
-  "nodes_raw": 122773,
-  "nodes_dedup": 58747,
+  "nodes_raw": 121913,
+  "nodes_dedup": 57489,
   "nodes_tcp_ok": 3000,
-  "nodes_tcp_reachable": 20065,
-  "nodes_probe_ok": 89,
-  "nodes_real_ok": 38,
+  "nodes_tcp_reachable": 19984,
+  "nodes_probe_ok": 112,
+  "nodes_real_ok": 46,
   "probe_error_details": [
     [
       "204",
-      2743
+      2723
     ],
     [
       "sing-box exited 1",
-      121
+      93
     ],
     [
       "test_one_timeout",
-      47
+      72
     ]
   ],
-  "nodes_verified_output": 38,
-  "nodes_global_output": 38,
+  "nodes_verified_output": 46,
+  "nodes_global_output": 48,
   "output_guard": {
     "verified": {
       "preserved": false,
-      "previous_count": 66,
-      "proposed_count": 38
+      "previous_count": 38,
+      "proposed_count": 46
     },
     "global": {
       "preserved": false,
-      "previous_count": 78,
-      "proposed_count": 38
+      "previous_count": 38,
+      "proposed_count": 48
     }
   },
-  "nodes_global_extra_from_cn_block": 0,
+  "nodes_global_extra_from_cn_block": 2,
   "global_skip_target_kinds": [
     "cn-block"
   ],
-  "nodes_all_output": 58747,
+  "nodes_all_output": 57489,
   "all_output_mode": "full",
   "protocol_dist": {
-    "trojan": 12085,
-    "vless": 73771,
-    "shadowsocks": 13592,
-    "hysteria2": 2804,
-    "vmess": 19637,
-    "tuic": 274,
-    "shadowsocksr": 207,
-    "anytls": 62,
-    "socks": 163,
-    "hysteria": 46,
-    "http": 132
+    "hysteria2": 2338,
+    "shadowsocks": 13685,
+    "trojan": 11874,
+    "vless": 73051,
+    "vmess": 20014,
+    "shadowsocksr": 259,
+    "tuic": 272,
+    "anytls": 64,
+    "socks": 176,
+    "hysteria": 47,
+    "http": 133
   },
   "filter_rule_hits": {
-    "vmess_security:auto": 5556,
-    "ss_method:aes-256-cfb": 519,
+    "ss_method:rc4-md5": 59,
     "ss_method:aes-128-cfb": 47,
-    "ss_method:rc4-md5": 56,
-    "vmess_security:none": 1014,
-    "vmess_network:grpc": 60,
-    "vmess_network:h2": 3,
-    "ssr_method:rc4-md5": 12,
-    "port:0": 11
+    "vmess_security:auto": 5575,
+    "vmess_network:grpc": 57,
+    "vmess_security:none": 1185,
+    "ss_method:aes-256-cfb": 580,
+    "ssr_method:rc4-md5": 26,
+    "port:0": 11,
+    "vmess_network:h2": 1
   },
   "protocol_pass_rate": {
     "vless": {
-      "pass": 38,
-      "fail": 8
+      "pass": 36,
+      "fail": 20
     },
     "hysteria2": {
-      "pass": 9,
-      "fail": 3
+      "pass": 14,
+      "fail": 1
     },
     "http": {
-      "pass": 25,
-      "fail": 2
+      "pass": 27,
+      "fail": 0
+    },
+    "shadowsocks": {
+      "pass": 9,
+      "fail": 0
     },
     "socks": {
       "pass": 2,
       "fail": 2
+    },
+    "anytls": {
+      "pass": 0,
+      "fail": 1
     }
   },
   "source_pass_rate": {
     "dragon": {
-      "pass": 48,
-      "fail": 13
+      "pass": 60,
+      "fail": 23
     },
     "ermaozi": {
-      "pass": 25,
-      "fail": 2
+      "pass": 27,
+      "fail": 0
     },
-    "Surfboard-tg-mixed": {
+    "mheidari-all": {
       "pass": 1,
       "fail": 0
+    },
+    "ermaozi-get_subscribe": {
+      "pass": 0,
+      "fail": 1
     }
   },
   "source_nodes": {
-    "dragon": 44682,
+    "dragon": 44011,
     "Au1rxx-base64": 1751,
     "Au1rxx-clash": 1751,
     "tonykong-clash": 5,
@@ -122,43 +134,43 @@
     "ninja-tuic": 1,
     "Surfboard-tg-mixed": 8271,
     "Surfboard-tg-vless": 5416,
-    "mheidari-all": 14300,
+    "mheidari-all": 14114,
     "vxiaov": 28,
     "freefq": 14,
     "ts-sf": 200,
-    "Pawdroid": 15,
-    "ermaozi": 442,
+    "Pawdroid": 11,
+    "ermaozi": 427,
     "zhangkai": 27,
     "Mr8AHAL": 1,
-    "chromego_merge": 195,
+    "chromego_merge": 196,
     "ts-sf-Fly": 201,
     "ripaojiedian-freenode": 19,
-    "mahdibland-V2RayAggregator": 4407,
-    "ermaozi-get_subscribe": 345,
-    "peasoft-NoMoreWalls": 105,
-    "roosterkid-openproxylist-v2ray": 83,
+    "mahdibland-V2RayAggregator": 4435,
+    "ermaozi-get_subscribe": 372,
+    "peasoft-NoMoreWalls": 98,
+    "roosterkid-openproxylist-v2ray": 107,
     "DeltaKronecker-all": 0,
     "moneyfly1-collectSub": 1164,
     "10ium-HighSpeed": 839,
-    "SoliSpirit-all": 11937,
+    "SoliSpirit-all": 11874,
     "10ium-ScrapeCategorize-Vless": 4864,
     "MatinGhanbari-all-sub": 3997,
     "barry-far-vless": 5597,
     "barry-far-Sub2": 500,
     "barry-far-Sub1": 493,
-    "MatinGhanbari-super-sub": 200,
+    "MatinGhanbari-super-sub": 199,
     "xiaoji235-airport-v2ray-all": 6752,
     "tg-ShadowsocksM": 4,
-    "tg-LonUp_M": 174,
-    "tg-oneclickvpnkeys": 73,
+    "tg-LonUp_M": 167,
+    "tg-oneclickvpnkeys": 77,
     "tg-V2RAYProxy": 217,
     "tg-configfa": 34,
     "tg-Outline_Vpn": 166,
     "tg-tv2rayrr": 113,
-    "tg-prrofile_purple": 149,
+    "tg-prrofile_purple": 156,
     "tg-proxy_mtm": 42,
     "tg-Hope_Net": 105,
-    "tg-V2ray_Alpha": 93,
+    "tg-V2ray_Alpha": 97,
     "tg-fastkanfig": 85,
     "tg-v2Source": 60,
     "tg-An0nymousTeam": 56,
@@ -168,7 +180,7 @@
     "tg-FreeV2rays": 20,
     "tg-v2ray_free_conf": 19,
     "tg-Free_Vpn_for_All_of_Us": 18,
-    "tg-V2rayngVpn": 43,
+    "tg-V2rayngVpn": 41,
     "tg-V2SayFree": 17,
     "tg-v2nodes": 20,
     "tg-OutlineReleasedKey": 50,
@@ -189,7 +201,7 @@
     "tg-PrivateVPNs": 12,
     "tg-BESTFORBEST66": 8,
     "tg-ISVvpn": 17,
-    "tg-proxy_kafee": 12,
+    "tg-proxy_kafee": 13,
     "tg-VmessProtocol": 0,
     "tg-v2raying": 55,
     "tg-mehduox_vpn": 5,
@@ -276,7 +288,7 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 200,
+      "parsed_nodes": 199,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -292,13 +304,13 @@
       "recommendation": "observe"
     },
     "Pawdroid": {
-      "score": 0.176,
+      "score": 0.175,
       "pass_rate": null,
       "smoothed_pass_rate": 0.5,
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 15,
+      "parsed_nodes": 11,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -309,17 +321,17 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 11937,
+      "parsed_nodes": 11874,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
     "Surfboard-tg-mixed": {
-      "score": 0.335,
-      "pass_rate": 1.0,
-      "smoothed_pass_rate": 0.667,
-      "pass": 1,
+      "score": 0.255,
+      "pass_rate": null,
+      "smoothed_pass_rate": 0.5,
+      "pass": 0,
       "fail": 0,
-      "tested": 1,
+      "tested": 0,
       "parsed_nodes": 8271,
       "consecutive_dead": 0,
       "recommendation": "observe"
@@ -375,40 +387,40 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 195,
+      "parsed_nodes": 196,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
     "dragon": {
-      "score": 0.858,
-      "pass_rate": 0.787,
-      "smoothed_pass_rate": 0.778,
-      "pass": 48,
-      "fail": 13,
-      "tested": 61,
-      "parsed_nodes": 44682,
+      "score": 0.798,
+      "pass_rate": 0.723,
+      "smoothed_pass_rate": 0.718,
+      "pass": 60,
+      "fail": 23,
+      "tested": 83,
+      "parsed_nodes": 44011,
       "consecutive_dead": 0,
       "recommendation": "prefer"
     },
     "ermaozi": {
-      "score": 0.914,
-      "pass_rate": 0.926,
-      "smoothed_pass_rate": 0.897,
-      "pass": 25,
-      "fail": 2,
+      "score": 0.983,
+      "pass_rate": 1.0,
+      "smoothed_pass_rate": 0.966,
+      "pass": 27,
+      "fail": 0,
       "tested": 27,
-      "parsed_nodes": 442,
+      "parsed_nodes": 427,
       "consecutive_dead": 0,
       "recommendation": "prefer"
     },
     "ermaozi-get_subscribe": {
-      "score": 0.189,
-      "pass_rate": null,
-      "smoothed_pass_rate": 0.5,
+      "score": 0.142,
+      "pass_rate": 0.0,
+      "smoothed_pass_rate": 0.333,
       "pass": 0,
-      "fail": 0,
-      "tested": 0,
-      "parsed_nodes": 345,
+      "fail": 1,
+      "tested": 1,
+      "parsed_nodes": 372,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -430,18 +442,18 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 4407,
+      "parsed_nodes": 4435,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
     "mheidari-all": {
-      "score": 0.255,
-      "pass_rate": null,
-      "smoothed_pass_rate": 0.5,
-      "pass": 0,
+      "score": 0.335,
+      "pass_rate": 1.0,
+      "smoothed_pass_rate": 0.667,
+      "pass": 1,
       "fail": 0,
-      "tested": 0,
-      "parsed_nodes": 14300,
+      "tested": 1,
+      "parsed_nodes": 14114,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -496,7 +508,7 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 105,
+      "parsed_nodes": 98,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -512,13 +524,13 @@
       "recommendation": "observe"
     },
     "roosterkid-openproxylist-v2ray": {
-      "score": 0.178,
+      "score": 0.179,
       "pass_rate": null,
       "smoothed_pass_rate": 0.5,
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 83,
+      "parsed_nodes": 107,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -672,7 +684,7 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 174,
+      "parsed_nodes": 167,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -782,7 +794,7 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 93,
+      "parsed_nodes": 97,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -793,7 +805,7 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 43,
+      "parsed_nodes": 41,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -903,7 +915,7 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 73,
+      "parsed_nodes": 77,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -919,13 +931,13 @@
       "recommendation": "observe"
     },
     "tg-proxy_kafee": {
-      "score": 0.175,
+      "score": 0.176,
       "pass_rate": null,
       "smoothed_pass_rate": 0.5,
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 12,
+      "parsed_nodes": 13,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -947,7 +959,7 @@
       "pass": 0,
       "fail": 0,
       "tested": 0,
-      "parsed_nodes": 149,
+      "parsed_nodes": 156,
       "consecutive_dead": 0,
       "recommendation": "observe"
     },
@@ -1184,26 +1196,34 @@
     }
   },
   "tcp_errors": {
-    "ConnectionResetError": 1,
-    "gaierror": 579,
-    "ConnectionRefusedError": 2572,
-    "TimeoutError": 17176,
-    "OSError": 375,
-    "SSRFBlocked": 4
+    "ConnectionRefusedError": 2402,
+    "TimeoutError": 16505,
+    "gaierror": 580,
+    "OSError": 334,
+    "SSRFBlocked": 5
   },
   "real_test_errors": {
-    "204": 2,
-    "cn-block": 1,
-    "speed": 1,
-    "test_one_timeout": 11
+    "204": 3,
+    "speed": 2,
+    "geo": 1,
+    "cn-block": 3,
+    "test_one_timeout": 15
   },
   "real_test_error_details": [
     {
       "error": "test_one_timeout:15.0s",
-      "count": 11
+      "count": 15
     },
     {
       "error": "204:ProxyError",
+      "count": 3
+    },
+    {
+      "error": "speed:ClientOSError",
+      "count": 2
+    },
+    {
+      "error": "geo:ClientOSError",
       "count": 1
     },
     {
@@ -1211,11 +1231,11 @@
       "count": 1
     },
     {
-      "error": "204:TimeoutError",
+      "error": "cn-block:ProxyError",
       "count": 1
     },
     {
-      "error": "speed:TimeoutError",
+      "error": "cn-block:TimeoutError",
       "count": 1
     }
   ],
@@ -1225,11 +1245,25 @@
       "reason": "15.0s",
       "status": null,
       "value": null,
-      "count": 11
+      "count": 15
     },
     {
       "target": "204",
       "reason": "ProxyError",
+      "status": null,
+      "value": null,
+      "count": 3
+    },
+    {
+      "target": "speed",
+      "reason": "ClientOSError",
+      "status": null,
+      "value": null,
+      "count": 2
+    },
+    {
+      "target": "geo",
+      "reason": "ClientOSError",
       "status": null,
       "value": null,
       "count": 1
@@ -1242,14 +1276,14 @@
       "count": 1
     },
     {
-      "target": "204",
-      "reason": "TimeoutError",
+      "target": "cn-block",
+      "reason": "ProxyError",
       "status": null,
       "value": null,
       "count": 1
     },
     {
-      "target": "speed",
+      "target": "cn-block",
       "reason": "TimeoutError",
       "status": null,
       "value": null,
@@ -1257,48 +1291,48 @@
     }
   ],
   "top_latencies_ms": [
-    269.7,
-    200.8,
-    271.4,
-    268.7,
-    318.0,
-    395.4,
-    522.4,
-    469.7,
-    335.9,
-    263.9,
-    583.7,
-    485.0,
+    317.6,
+    298.6,
+    316.1,
+    401.8,
+    274.8,
+    288.7,
+    391.9,
+    289.0,
+    649.8,
+    373.5,
+    362.6,
+    368.2,
+    298.5,
+    337.0,
+    523.5,
+    497.9,
+    542.7,
+    615.9,
     591.2,
-    622.6,
-    731.4,
-    706.4,
-    664.0,
-    708.9,
-    842.5,
-    823.8
+    593.3
   ],
   "top_jitters_ms": [
-    690.4,
-    559.2,
-    573.5,
-    570.3,
-    714.5,
-    754.1,
-    1081.6,
-    1032.3,
-    688.8,
-    562.4,
-    590.2,
-    543.4,
-    1306.2,
-    1127.6,
-    1111.6,
-    958.0,
-    980.3,
-    1115.5,
-    1473.8,
-    1408.2
+    624.3,
+    771.7,
+    800.8,
+    1018.3,
+    624.4,
+    699.1,
+    948.1,
+    654.4,
+    1633.8,
+    836.7,
+    769.5,
+    745.9,
+    676.5,
+    721.5,
+    1058.1,
+    499.2,
+    886.1,
+    1087.7,
+    888.1,
+    918.5
   ],
   "scoring": {
     "weights": {
@@ -1320,120 +1354,18 @@
   },
   "top_scores": [
     {
-      "tag": "vless-172.233.139.98",
-      "server": "172.233.139.98",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 349.9,
-      "jitter_ms": 819.4,
-      "score": 73.97,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.7872,
-          "weight": 25.0,
-          "points": 19.68
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 1.0,
-          "weight": 10.0,
-          "points": 10.0
-        },
-        "speed": {
-          "score": 0.7606,
-          "weight": 10.0,
-          "points": 7.61
-        },
-        "fingerprint_resistance": {
-          "score": 1.0,
-          "weight": 5.0,
-          "points": 5.0
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 3.0,
-      "speed_kbps": 382.7,
-      "fingerprint_resistance": "high",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
-      "tag": "http-172.64.69.89",
-      "server": "172.64.69.89",
-      "type": "http",
-      "source": "ermaozi",
-      "latency_ms": 269.7,
-      "jitter_ms": 690.4,
-      "score": 73.17,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.8614,
-          "weight": 25.0,
-          "points": 21.53
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 0.0,
-          "weight": 10.0,
-          "points": 0.0
-        },
-        "speed": {
-          "score": 1.0,
-          "weight": 10.0,
-          "points": 10.0
-        },
-        "fingerprint_resistance": {
-          "score": 0.5,
-          "weight": 5.0,
-          "points": 2.5
-        },
-        "protocol_history": {
-          "score": 0.9655,
-          "weight": 15.0,
-          "points": 14.48
-        },
-        "source_history": {
-          "score": 0.983,
-          "weight": 20.0,
-          "points": 19.66
-        }
-      },
-      "stability_bonus": 5.0,
-      "speed_kbps": 806.1,
-      "fingerprint_resistance": "low",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
       "tag": "𔒰‎ ＳＥＧＡＲＯ",
-      "server": "66.94.121.46",
+      "server": "206.189.229.48",
       "type": "hysteria2",
       "source": "dragon",
-      "latency_ms": 200.8,
-      "jitter_ms": 559.2,
-      "score": 70.76,
+      "latency_ms": 280.4,
+      "jitter_ms": 678.7,
+      "score": 71.12,
       "score_breakdown": {
         "latency": {
-          "score": 0.9252,
+          "score": 0.8515,
           "weight": 25.0,
-          "points": 23.13
+          "points": 21.29
         },
         "jitter": {
           "score": 0.0,
@@ -1441,9 +1373,9 @@
           "points": 0.0
         },
         "tcp": {
-          "score": 0.0,
+          "score": 0.3961,
           "weight": 10.0,
-          "points": 0.0
+          "points": 3.96
         },
         "speed": {
           "score": 1.0,
@@ -1456,35 +1388,137 @@
           "points": 4.0
         },
         "protocol_history": {
-          "score": 0.7857,
+          "score": 0.7143,
           "weight": 15.0,
-          "points": 11.79
+          "points": 10.71
         },
         "source_history": {
-          "score": 0.842,
+          "score": 0.858,
           "weight": 20.0,
-          "points": 16.84
+          "points": 17.16
         }
       },
-      "stability_bonus": 5.0,
-      "speed_kbps": 1847.0,
+      "stability_bonus": 4.0,
+      "speed_kbps": 535.4,
       "fingerprint_resistance": "medium",
       "netflix": true,
       "chatgpt": true
     },
     {
-      "tag": "http-usgp1-cdn-route.couldflare-cdn.com",
-      "server": "usgp1-cdn-route.couldflare-cdn.com",
-      "type": "http",
-      "source": "ermaozi",
-      "latency_ms": 271.4,
-      "jitter_ms": 573.5,
-      "score": 70.23,
+      "tag": "@vpnbaz",
+      "server": "169.40.42.74",
+      "type": "vless",
+      "source": "dragon",
+      "latency_ms": 405.5,
+      "jitter_ms": 848.3,
+      "score": 70.5,
       "score_breakdown": {
         "latency": {
-          "score": 0.8598,
+          "score": 0.7356,
           "weight": 25.0,
-          "points": 21.5
+          "points": 18.39
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.638,
+          "weight": 10.0,
+          "points": 6.38
+        },
+        "speed": {
+          "score": 0.7382,
+          "weight": 10.0,
+          "points": 7.38
+        },
+        "fingerprint_resistance": {
+          "score": 1.0,
+          "weight": 5.0,
+          "points": 5.0
+        },
+        "protocol_history": {
+          "score": 0.8125,
+          "weight": 15.0,
+          "points": 12.19
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 4.0,
+      "speed_kbps": 371.7,
+      "fingerprint_resistance": "high",
+      "netflix": false,
+      "chatgpt": true
+    },
+    {
+      "tag": "vless-172.233.139.98",
+      "server": "172.233.139.98",
+      "type": "vless",
+      "source": "dragon",
+      "latency_ms": 317.6,
+      "jitter_ms": 624.3,
+      "score": 70.32,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.817,
+          "weight": 25.0,
+          "points": 20.43
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.6268,
+          "weight": 10.0,
+          "points": 6.27
+        },
+        "speed": {
+          "score": 0.5271,
+          "weight": 10.0,
+          "points": 5.27
+        },
+        "fingerprint_resistance": {
+          "score": 1.0,
+          "weight": 5.0,
+          "points": 5.0
+        },
+        "protocol_history": {
+          "score": 0.8125,
+          "weight": 15.0,
+          "points": 12.19
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 4.0,
+      "speed_kbps": 268.3,
+      "fingerprint_resistance": "high",
+      "netflix": true,
+      "chatgpt": true
+    },
+    {
+      "tag": "http-172.64.69.89",
+      "server": "172.64.69.89",
+      "type": "http",
+      "source": "ermaozi",
+      "latency_ms": 298.6,
+      "jitter_ms": 771.7,
+      "score": 70.1,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.8347,
+          "weight": 25.0,
+          "points": 20.87
         },
         "jitter": {
           "score": 0.0,
@@ -1497,9 +1531,9 @@
           "points": 0.0
         },
         "speed": {
-          "score": 0.7092,
+          "score": 1.0,
           "weight": 10.0,
-          "points": 7.09
+          "points": 10.0
         },
         "fingerprint_resistance": {
           "score": 0.5,
@@ -1507,35 +1541,596 @@
           "points": 2.5
         },
         "protocol_history": {
-          "score": 0.9655,
+          "score": 0.8966,
           "weight": 15.0,
-          "points": 14.48
+          "points": 13.45
         },
         "source_history": {
-          "score": 0.983,
+          "score": 0.914,
           "weight": 20.0,
-          "points": 19.66
+          "points": 18.28
         }
       },
       "stability_bonus": 5.0,
-      "speed_kbps": 357.5,
+      "speed_kbps": 882.4,
       "fingerprint_resistance": "low",
       "netflix": true,
       "chatgpt": true
     },
     {
-      "tag": "http-138.199.35.200",
-      "server": "138.199.35.200",
+      "tag": "http-23.133.176.14",
+      "server": "23.133.176.14",
       "type": "http",
       "source": "ermaozi",
-      "latency_ms": 268.7,
-      "jitter_ms": 570.3,
-      "score": 69.72,
+      "latency_ms": 316.1,
+      "jitter_ms": 800.8,
+      "score": 69.69,
       "score_breakdown": {
         "latency": {
-          "score": 0.8623,
+          "score": 0.8184,
           "weight": 25.0,
-          "points": 21.56
+          "points": 20.46
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.0,
+          "weight": 10.0,
+          "points": 0.0
+        },
+        "speed": {
+          "score": 1.0,
+          "weight": 10.0,
+          "points": 10.0
+        },
+        "fingerprint_resistance": {
+          "score": 0.5,
+          "weight": 5.0,
+          "points": 2.5
+        },
+        "protocol_history": {
+          "score": 0.8966,
+          "weight": 15.0,
+          "points": 13.45
+        },
+        "source_history": {
+          "score": 0.914,
+          "weight": 20.0,
+          "points": 18.28
+        }
+      },
+      "stability_bonus": 5.0,
+      "speed_kbps": 589.4,
+      "fingerprint_resistance": "low",
+      "netflix": true,
+      "chatgpt": true
+    },
+    {
+      "tag": "FREE-DE-au-b19cdb",
+      "server": "169.40.42.89",
+      "type": "vless",
+      "source": "dragon",
+      "latency_ms": 398.9,
+      "jitter_ms": 910.9,
+      "score": 69.22,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.7417,
+          "weight": 25.0,
+          "points": 18.54
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.5886,
+          "weight": 10.0,
+          "points": 5.89
+        },
+        "speed": {
+          "score": 0.7445,
+          "weight": 10.0,
+          "points": 7.44
+        },
+        "fingerprint_resistance": {
+          "score": 1.0,
+          "weight": 5.0,
+          "points": 5.0
+        },
+        "protocol_history": {
+          "score": 0.8125,
+          "weight": 15.0,
+          "points": 12.19
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 3.0,
+      "speed_kbps": 374.8,
+      "fingerprint_resistance": "high",
+      "netflix": false,
+      "chatgpt": true
+    },
+    {
+      "tag": "vless-185.95.231.156",
+      "server": "185.95.231.156",
+      "type": "vless",
+      "source": "dragon",
+      "latency_ms": 401.8,
+      "jitter_ms": 1018.3,
+      "score": 69.09,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.7391,
+          "weight": 25.0,
+          "points": 18.48
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.6076,
+          "weight": 10.0,
+          "points": 6.08
+        },
+        "speed": {
+          "score": 0.7178,
+          "weight": 10.0,
+          "points": 7.18
+        },
+        "fingerprint_resistance": {
+          "score": 1.0,
+          "weight": 5.0,
+          "points": 5.0
+        },
+        "protocol_history": {
+          "score": 0.8125,
+          "weight": 15.0,
+          "points": 12.19
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 3.0,
+      "speed_kbps": 361.7,
+      "fingerprint_resistance": "high",
+      "netflix": false,
+      "chatgpt": true
+    },
+    {
+      "tag": "vless-67.220.73.204",
+      "server": "67.220.73.204",
+      "type": "vless",
+      "source": "dragon",
+      "latency_ms": 274.8,
+      "jitter_ms": 624.4,
+      "score": 67.89,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.8566,
+          "weight": 25.0,
+          "points": 21.42
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.4808,
+          "weight": 10.0,
+          "points": 4.81
+        },
+        "speed": {
+          "score": 0.3314,
+          "weight": 10.0,
+          "points": 3.31
+        },
+        "fingerprint_resistance": {
+          "score": 1.0,
+          "weight": 5.0,
+          "points": 5.0
+        },
+        "protocol_history": {
+          "score": 0.8125,
+          "weight": 15.0,
+          "points": 12.19
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 4.0,
+      "speed_kbps": 172.4,
+      "fingerprint_resistance": "high",
+      "netflix": true,
+      "chatgpt": true
+    },
+    {
+      "tag": "FREE-DE-au-aa84c9",
+      "server": "169.40.42.202",
+      "type": "vless",
+      "source": "dragon",
+      "latency_ms": 417.2,
+      "jitter_ms": 873.0,
+      "score": 67.73,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.7248,
+          "weight": 25.0,
+          "points": 18.12
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.5918,
+          "weight": 10.0,
+          "points": 5.92
+        },
+        "speed": {
+          "score": 0.5337,
+          "weight": 10.0,
+          "points": 5.34
+        },
+        "fingerprint_resistance": {
+          "score": 1.0,
+          "weight": 5.0,
+          "points": 5.0
+        },
+        "protocol_history": {
+          "score": 0.8125,
+          "weight": 15.0,
+          "points": 12.19
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 4.0,
+      "speed_kbps": 271.5,
+      "fingerprint_resistance": "high",
+      "netflix": false,
+      "chatgpt": true
+    },
+    {
+      "tag": "𔒰‎ ＳＥＧＡＲＯ",
+      "server": "37.19.198.160",
+      "type": "shadowsocks",
+      "source": "dragon",
+      "latency_ms": 288.7,
+      "jitter_ms": 699.1,
+      "score": 67.43,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.8438,
+          "weight": 25.0,
+          "points": 21.1
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.5666,
+          "weight": 10.0,
+          "points": 5.67
+        },
+        "speed": {
+          "score": 1.0,
+          "weight": 10.0,
+          "points": 10.0
+        },
+        "fingerprint_resistance": {
+          "score": 0.2,
+          "weight": 5.0,
+          "points": 1.0
+        },
+        "protocol_history": {
+          "score": 0.5,
+          "weight": 15.0,
+          "points": 7.5
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 5.0,
+      "speed_kbps": 530.0,
+      "fingerprint_resistance": "none",
+      "netflix": true,
+      "chatgpt": true
+    },
+    {
+      "tag": "FREE-DE-au-76ce3f",
+      "server": "169.40.42.163",
+      "type": "vless",
+      "source": "dragon",
+      "latency_ms": 466.9,
+      "jitter_ms": 915.0,
+      "score": 67.39,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.6788,
+          "weight": 25.0,
+          "points": 16.97
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.5199,
+          "weight": 10.0,
+          "points": 5.2
+        },
+        "speed": {
+          "score": 0.5867,
+          "weight": 10.0,
+          "points": 5.87
+        },
+        "fingerprint_resistance": {
+          "score": 1.0,
+          "weight": 5.0,
+          "points": 5.0
+        },
+        "protocol_history": {
+          "score": 0.8125,
+          "weight": 15.0,
+          "points": 12.19
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 5.0,
+      "speed_kbps": 297.5,
+      "fingerprint_resistance": "high",
+      "netflix": false,
+      "chatgpt": true
+    },
+    {
+      "tag": "FREE-DE-au-09ce5a",
+      "server": "169.40.42.229",
+      "type": "vless",
+      "source": "dragon",
+      "latency_ms": 433.9,
+      "jitter_ms": 891.0,
+      "score": 66.57,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.7094,
+          "weight": 25.0,
+          "points": 17.73
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.6443,
+          "weight": 10.0,
+          "points": 6.44
+        },
+        "speed": {
+          "score": 0.3053,
+          "weight": 10.0,
+          "points": 3.05
+        },
+        "fingerprint_resistance": {
+          "score": 1.0,
+          "weight": 5.0,
+          "points": 5.0
+        },
+        "protocol_history": {
+          "score": 0.8125,
+          "weight": 15.0,
+          "points": 12.19
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 5.0,
+      "speed_kbps": 159.6,
+      "fingerprint_resistance": "high",
+      "netflix": false,
+      "chatgpt": true
+    },
+    {
+      "tag": "𔒰‎ ＳＥＧＡＲＯ",
+      "server": "45.86.51.18",
+      "type": "shadowsocks",
+      "source": "dragon",
+      "latency_ms": 293.2,
+      "jitter_ms": 728.9,
+      "score": 66.14,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.8396,
+          "weight": 25.0,
+          "points": 20.99
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.5696,
+          "weight": 10.0,
+          "points": 5.7
+        },
+        "speed": {
+          "score": 0.9294,
+          "weight": 10.0,
+          "points": 9.29
+        },
+        "fingerprint_resistance": {
+          "score": 0.1,
+          "weight": 5.0,
+          "points": 0.5
+        },
+        "protocol_history": {
+          "score": 0.5,
+          "weight": 15.0,
+          "points": 7.5
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 5.0,
+      "speed_kbps": 465.4,
+      "fingerprint_resistance": "none",
+      "netflix": true,
+      "chatgpt": true
+    },
+    {
+      "tag": "𔒰‎ ＳＥＧＡＲＯ",
+      "server": "185.230.230.18",
+      "type": "shadowsocks",
+      "source": "dragon",
+      "latency_ms": 304.0,
+      "jitter_ms": 714.3,
+      "score": 65.5,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.8297,
+          "weight": 25.0,
+          "points": 20.74
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.5702,
+          "weight": 10.0,
+          "points": 5.7
+        },
+        "speed": {
+          "score": 0.8896,
+          "weight": 10.0,
+          "points": 8.9
+        },
+        "fingerprint_resistance": {
+          "score": 0.1,
+          "weight": 5.0,
+          "points": 0.5
+        },
+        "protocol_history": {
+          "score": 0.5,
+          "weight": 15.0,
+          "points": 7.5
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 5.0,
+      "speed_kbps": 445.9,
+      "fingerprint_resistance": "none",
+      "netflix": true,
+      "chatgpt": true
+    },
+    {
+      "tag": "𔒰‎ ＳＥＧＡＲＯ",
+      "server": "185.215.132.9",
+      "type": "shadowsocks",
+      "source": "dragon",
+      "latency_ms": 291.7,
+      "jitter_ms": 672.5,
+      "score": 64.99,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.841,
+          "weight": 25.0,
+          "points": 21.02
+        },
+        "jitter": {
+          "score": 0.0,
+          "weight": 15.0,
+          "points": 0.0
+        },
+        "tcp": {
+          "score": 0.5642,
+          "weight": 10.0,
+          "points": 5.64
+        },
+        "speed": {
+          "score": 0.8169,
+          "weight": 10.0,
+          "points": 8.17
+        },
+        "fingerprint_resistance": {
+          "score": 0.1,
+          "weight": 5.0,
+          "points": 0.5
+        },
+        "protocol_history": {
+          "score": 0.5,
+          "weight": 15.0,
+          "points": 7.5
+        },
+        "source_history": {
+          "score": 0.858,
+          "weight": 20.0,
+          "points": 17.16
+        }
+      },
+      "stability_bonus": 5.0,
+      "speed_kbps": 410.3,
+      "fingerprint_resistance": "none",
+      "netflix": true,
+      "chatgpt": true
+    },
+    {
+      "tag": "http-149.88.21.129",
+      "server": "149.88.21.129",
+      "type": "http",
+      "source": "ermaozi",
+      "latency_ms": 391.9,
+      "jitter_ms": 948.1,
+      "score": 64.96,
+      "score_breakdown": {
+        "latency": {
+          "score": 0.7483,
+          "weight": 25.0,
+          "points": 18.71
         },
         "jitter": {
           "score": 0.0,
@@ -1553,19 +2148,19 @@
           "points": 7.02
         },
         "fingerprint_resistance": {
-          "score": 0.4,
+          "score": 0.5,
           "weight": 5.0,
-          "points": 2.0
+          "points": 2.5
         },
         "protocol_history": {
-          "score": 0.9655,
+          "score": 0.8966,
           "weight": 15.0,
-          "points": 14.48
+          "points": 13.45
         },
         "source_history": {
-          "score": 0.983,
+          "score": 0.914,
           "weight": 20.0,
-          "points": 19.66
+          "points": 18.28
         }
       },
       "stability_bonus": 5.0,
@@ -1575,120 +2170,18 @@
       "chatgpt": true
     },
     {
-      "tag": "http-38.95.111.226",
-      "server": "38.95.111.226",
-      "type": "http",
-      "source": "ermaozi",
-      "latency_ms": 318.0,
-      "jitter_ms": 714.5,
-      "score": 68.55,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.8167,
-          "weight": 25.0,
-          "points": 20.42
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 0.0,
-          "weight": 10.0,
-          "points": 0.0
-        },
-        "speed": {
-          "score": 0.6994,
-          "weight": 10.0,
-          "points": 6.99
-        },
-        "fingerprint_resistance": {
-          "score": 0.4,
-          "weight": 5.0,
-          "points": 2.0
-        },
-        "protocol_history": {
-          "score": 0.9655,
-          "weight": 15.0,
-          "points": 14.48
-        },
-        "source_history": {
-          "score": 0.983,
-          "weight": 20.0,
-          "points": 19.66
-        }
-      },
-      "stability_bonus": 5.0,
-      "speed_kbps": 352.7,
-      "fingerprint_resistance": "low",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
-      "tag": "4Sarina-1fcabad876",
-      "server": "169.40.42.163",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 500.1,
-      "jitter_ms": 1038.9,
-      "score": 66.94,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.6481,
-          "weight": 25.0,
-          "points": 16.2
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 1.0,
-          "weight": 10.0,
-          "points": 10.0
-        },
-        "speed": {
-          "score": 0.3063,
-          "weight": 10.0,
-          "points": 3.06
-        },
-        "fingerprint_resistance": {
-          "score": 1.0,
-          "weight": 5.0,
-          "points": 5.0
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 4.0,
-      "speed_kbps": 160.1,
-      "fingerprint_resistance": "high",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
       "tag": "𔒰‎ ＳＥＧＡＲＯ",
-      "server": "172.87.24.53",
-      "type": "hysteria2",
+      "server": "185.215.132.18",
+      "type": "shadowsocks",
       "source": "dragon",
-      "latency_ms": 237.6,
-      "jitter_ms": 543.6,
-      "score": 66.86,
+      "latency_ms": 289.0,
+      "jitter_ms": 654.4,
+      "score": 64.61,
       "score_breakdown": {
         "latency": {
-          "score": 0.8911,
+          "score": 0.8435,
           "weight": 25.0,
-          "points": 22.28
+          "points": 21.09
         },
         "jitter": {
           "score": 0.0,
@@ -1696,218 +2189,14 @@
           "points": 0.0
         },
         "tcp": {
-          "score": 0.0,
+          "score": 0.5641,
           "weight": 10.0,
-          "points": 0.0
+          "points": 5.64
         },
         "speed": {
-          "score": 0.7049,
+          "score": 0.772,
           "weight": 10.0,
-          "points": 7.05
-        },
-        "fingerprint_resistance": {
-          "score": 0.78,
-          "weight": 5.0,
-          "points": 3.9
-        },
-        "protocol_history": {
-          "score": 0.7857,
-          "weight": 15.0,
-          "points": 11.79
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 5.0,
-      "speed_kbps": 355.4,
-      "fingerprint_resistance": "medium",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
-      "tag": "4Jadi-b684ccb52f",
-      "server": "169.40.42.74",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 467.3,
-      "jitter_ms": 977.1,
-      "score": 66.75,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.6784,
-          "weight": 25.0,
-          "points": 16.96
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 1.0,
-          "weight": 10.0,
-          "points": 10.0
-        },
-        "speed": {
-          "score": 0.3108,
-          "weight": 10.0,
-          "points": 3.11
-        },
-        "fingerprint_resistance": {
-          "score": 1.0,
-          "weight": 5.0,
-          "points": 5.0
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 3.0,
-      "speed_kbps": 162.3,
-      "fingerprint_resistance": "high",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
-      "tag": "4FreeIran-040a00cabd",
-      "server": "74.208.55.79",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 395.4,
-      "jitter_ms": 754.1,
-      "score": 66.58,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.745,
-          "weight": 25.0,
-          "points": 18.63
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 1.0,
-          "weight": 10.0,
-          "points": 10.0
-        },
-        "speed": {
-          "score": 0.4273,
-          "weight": 10.0,
-          "points": 4.27
-        },
-        "fingerprint_resistance": {
-          "score": 1.0,
-          "weight": 5.0,
-          "points": 5.0
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 0.0,
-      "speed_kbps": 219.4,
-      "fingerprint_resistance": "high",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
-      "tag": "4Nika-251a1903de",
-      "server": "169.40.42.35",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 522.4,
-      "jitter_ms": 1081.6,
-      "score": 66.11,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.6274,
-          "weight": 25.0,
-          "points": 15.68
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 1.0,
-          "weight": 10.0,
-          "points": 10.0
-        },
-        "speed": {
-          "score": 0.2751,
-          "weight": 10.0,
-          "points": 2.75
-        },
-        "fingerprint_resistance": {
-          "score": 1.0,
-          "weight": 5.0,
-          "points": 5.0
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 4.0,
-      "speed_kbps": 144.8,
-      "fingerprint_resistance": "high",
-      "netflix": false,
-      "chatgpt": true
-    },
-    {
-      "tag": "vless-45.138.100.248",
-      "server": "45.138.100.248",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 469.7,
-      "jitter_ms": 1032.3,
-      "score": 65.06,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.6762,
-          "weight": 25.0,
-          "points": 16.91
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 0.9677,
-          "weight": 10.0,
-          "points": 9.68
-        },
-        "speed": {
-          "score": 0.4294,
-          "weight": 10.0,
-          "points": 4.29
+          "points": 7.72
         },
         "fingerprint_resistance": {
           "score": 0.1,
@@ -1915,50 +2204,50 @@
           "points": 0.5
         },
         "protocol_history": {
-          "score": 0.7895,
+          "score": 0.5,
           "weight": 15.0,
-          "points": 11.84
+          "points": 7.5
         },
         "source_history": {
-          "score": 0.842,
+          "score": 0.858,
           "weight": 20.0,
-          "points": 16.84
+          "points": 17.16
         }
       },
       "stability_bonus": 5.0,
-      "speed_kbps": 220.4,
+      "speed_kbps": 388.3,
       "fingerprint_resistance": "none",
       "netflix": true,
       "chatgpt": true
     },
     {
       "tag": "𔒰‎ ＳＥＧＡＲＯ",
-      "server": "23.94.78.254",
+      "server": "8.209.247.109",
       "type": "hysteria2",
       "source": "dragon",
-      "latency_ms": 318.5,
-      "jitter_ms": 809.5,
-      "score": 65.03,
+      "latency_ms": 279.4,
+      "jitter_ms": 273.6,
+      "score": 63.98,
       "score_breakdown": {
         "latency": {
-          "score": 0.8162,
+          "score": 0.8524,
           "weight": 25.0,
-          "points": 20.4
+          "points": 21.31
         },
         "jitter": {
-          "score": 0.0,
+          "score": 0.316,
           "weight": 15.0,
-          "points": 0.0
+          "points": 4.74
         },
         "tcp": {
-          "score": 0.0,
+          "score": 0.2773,
           "weight": 10.0,
-          "points": 0.0
+          "points": 2.77
         },
         "speed": {
-          "score": 1.0,
+          "score": 0.329,
           "weight": 10.0,
-          "points": 10.0
+          "points": 3.29
         },
         "fingerprint_resistance": {
           "score": 0.8,
@@ -1966,86 +2255,35 @@
           "points": 4.0
         },
         "protocol_history": {
-          "score": 0.7857,
+          "score": 0.7143,
           "weight": 15.0,
-          "points": 11.79
+          "points": 10.71
         },
         "source_history": {
-          "score": 0.842,
+          "score": 0.858,
           "weight": 20.0,
-          "points": 16.84
+          "points": 17.16
         }
       },
-      "stability_bonus": 2.0,
-      "speed_kbps": 533.5,
+      "stability_bonus": 0.0,
+      "speed_kbps": 171.2,
       "fingerprint_resistance": "medium",
-      "netflix": true,
+      "netflix": false,
       "chatgpt": true
     },
     {
-      "tag": "http-23.133.176.14",
-      "server": "23.133.176.14",
-      "type": "http",
-      "source": "ermaozi",
-      "latency_ms": 335.9,
-      "jitter_ms": 688.8,
-      "score": 64.91,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.8,
-          "weight": 25.0,
-          "points": 20.0
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 0.0,
-          "weight": 10.0,
-          "points": 0.0
-        },
-        "speed": {
-          "score": 0.3271,
-          "weight": 10.0,
-          "points": 3.27
-        },
-        "fingerprint_resistance": {
-          "score": 0.5,
-          "weight": 5.0,
-          "points": 2.5
-        },
-        "protocol_history": {
-          "score": 0.9655,
-          "weight": 15.0,
-          "points": 14.48
-        },
-        "source_history": {
-          "score": 0.983,
-          "weight": 20.0,
-          "points": 19.66
-        }
-      },
-      "stability_bonus": 5.0,
-      "speed_kbps": 170.3,
-      "fingerprint_resistance": "low",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
-      "tag": "4Sarina-74e3247c8f",
-      "server": "169.40.42.231",
+      "tag": "vless-209.200.246.148",
+      "server": "209.200.246.148",
       "type": "vless",
       "source": "dragon",
-      "latency_ms": 519.1,
-      "jitter_ms": 1120.9,
-      "score": 64.14,
+      "latency_ms": 649.8,
+      "jitter_ms": 1633.8,
+      "score": 63.82,
       "score_breakdown": {
         "latency": {
-          "score": 0.6304,
+          "score": 0.5094,
           "weight": 25.0,
-          "points": 15.76
+          "points": 12.74
         },
         "jitter": {
           "score": 0.0,
@@ -2053,14 +2291,14 @@
           "points": 0.0
         },
         "tcp": {
-          "score": 1.0,
+          "score": 0.5727,
           "weight": 10.0,
-          "points": 10.0
+          "points": 5.73
         },
         "speed": {
-          "score": 0.2698,
+          "score": 0.6,
           "weight": 10.0,
-          "points": 2.7
+          "points": 6.0
         },
         "fingerprint_resistance": {
           "score": 1.0,
@@ -2068,35 +2306,35 @@
           "points": 5.0
         },
         "protocol_history": {
-          "score": 0.7895,
+          "score": 0.8125,
           "weight": 15.0,
-          "points": 11.84
+          "points": 12.19
         },
         "source_history": {
-          "score": 0.842,
+          "score": 0.858,
           "weight": 20.0,
-          "points": 16.84
+          "points": 17.16
         }
       },
-      "stability_bonus": 2.0,
-      "speed_kbps": 142.2,
+      "stability_bonus": 5.0,
+      "speed_kbps": 304.0,
       "fingerprint_resistance": "high",
-      "netflix": true,
+      "netflix": false,
       "chatgpt": true
     },
     {
-      "tag": "http-138.199.35.219",
-      "server": "138.199.35.219",
+      "tag": "http-138.199.35.200",
+      "server": "138.199.35.200",
       "type": "http",
       "source": "ermaozi",
-      "latency_ms": 263.9,
-      "jitter_ms": 562.4,
-      "score": 63.93,
+      "latency_ms": 373.5,
+      "jitter_ms": 836.7,
+      "score": 63.51,
       "score_breakdown": {
         "latency": {
-          "score": 0.8667,
+          "score": 0.7653,
           "weight": 25.0,
-          "points": 21.67
+          "points": 19.13
         },
         "jitter": {
           "score": 0.0,
@@ -2109,9 +2347,9 @@
           "points": 0.0
         },
         "speed": {
-          "score": 0.6116,
+          "score": 0.5651,
           "weight": 10.0,
-          "points": 6.12
+          "points": 5.65
         },
         "fingerprint_resistance": {
           "score": 0.4,
@@ -2119,224 +2357,20 @@
           "points": 2.0
         },
         "protocol_history": {
-          "score": 0.9655,
+          "score": 0.8966,
           "weight": 15.0,
-          "points": 14.48
+          "points": 13.45
         },
         "source_history": {
-          "score": 0.983,
+          "score": 0.914,
           "weight": 20.0,
-          "points": 19.66
+          "points": 18.28
         }
       },
-      "stability_bonus": 0.0,
-      "speed_kbps": 309.7,
+      "stability_bonus": 5.0,
+      "speed_kbps": 286.9,
       "fingerprint_resistance": "low",
       "netflix": true,
-      "chatgpt": true
-    },
-    {
-      "tag": "vless-8.217.1.203",
-      "server": "8.217.1.203",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 409.0,
-      "jitter_ms": 345.4,
-      "score": 63.03,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.7324,
-          "weight": 25.0,
-          "points": 18.31
-        },
-        "jitter": {
-          "score": 0.1366,
-          "weight": 15.0,
-          "points": 2.05
-        },
-        "tcp": {
-          "score": 0.7054,
-          "weight": 10.0,
-          "points": 7.05
-        },
-        "speed": {
-          "score": 0.1937,
-          "weight": 10.0,
-          "points": 1.94
-        },
-        "fingerprint_resistance": {
-          "score": 1.0,
-          "weight": 5.0,
-          "points": 5.0
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 0.0,
-      "speed_kbps": 104.9,
-      "fingerprint_resistance": "high",
-      "netflix": false,
-      "chatgpt": true
-    },
-    {
-      "tag": "4Sarina-40bc8d268f",
-      "server": "169.40.42.229",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 766.0,
-      "jitter_ms": 1717.5,
-      "score": 62.51,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.4019,
-          "weight": 25.0,
-          "points": 10.05
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 1.0,
-          "weight": 10.0,
-          "points": 10.0
-        },
-        "speed": {
-          "score": 0.378,
-          "weight": 10.0,
-          "points": 3.78
-        },
-        "fingerprint_resistance": {
-          "score": 1.0,
-          "weight": 5.0,
-          "points": 5.0
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 5.0,
-      "speed_kbps": 195.2,
-      "fingerprint_resistance": "high",
-      "netflix": true,
-      "chatgpt": true
-    },
-    {
-      "tag": "vless-8.210.92.38",
-      "server": "8.210.92.38",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 409.8,
-      "jitter_ms": 344.7,
-      "score": 62.44,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.7316,
-          "weight": 25.0,
-          "points": 18.29
-        },
-        "jitter": {
-          "score": 0.1383,
-          "weight": 15.0,
-          "points": 2.07
-        },
-        "tcp": {
-          "score": 0.6369,
-          "weight": 10.0,
-          "points": 6.37
-        },
-        "speed": {
-          "score": 0.2031,
-          "weight": 10.0,
-          "points": 2.03
-        },
-        "fingerprint_resistance": {
-          "score": 1.0,
-          "weight": 5.0,
-          "points": 5.0
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 0.0,
-      "speed_kbps": 109.5,
-      "fingerprint_resistance": "high",
-      "netflix": false,
-      "chatgpt": true
-    },
-    {
-      "tag": "vless-139.162.27.96",
-      "server": "139.162.27.96",
-      "type": "vless",
-      "source": "dragon",
-      "latency_ms": 583.7,
-      "jitter_ms": 590.2,
-      "score": 62.32,
-      "score_breakdown": {
-        "latency": {
-          "score": 0.5706,
-          "weight": 25.0,
-          "points": 14.27
-        },
-        "jitter": {
-          "score": 0.0,
-          "weight": 15.0,
-          "points": 0.0
-        },
-        "tcp": {
-          "score": 0.9157,
-          "weight": 10.0,
-          "points": 9.16
-        },
-        "speed": {
-          "score": 0.1306,
-          "weight": 10.0,
-          "points": 1.31
-        },
-        "fingerprint_resistance": {
-          "score": 0.78,
-          "weight": 5.0,
-          "points": 3.9
-        },
-        "protocol_history": {
-          "score": 0.7895,
-          "weight": 15.0,
-          "points": 11.84
-        },
-        "source_history": {
-          "score": 0.842,
-          "weight": 20.0,
-          "points": 16.84
-        }
-      },
-      "stability_bonus": 5.0,
-      "speed_kbps": 74.0,
-      "fingerprint_resistance": "medium",
-      "netflix": false,
       "chatgpt": true
     }
   ],
