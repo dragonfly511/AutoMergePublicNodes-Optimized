@@ -324,17 +324,17 @@ MIT
 
 | 指标 | 数值 |
 | --- | --- |
-| 更新时间 | 2026-12-04 20:35:25 |
+| 更新时间 | 2026-12-05 06:48:43 |
 | 版本 | 2.4.0 |
 | 订阅源 | 87/108 |
-| 原始节点 | 123875 |
-| 去重后 | 59858 |
+| 原始节点 | 123457 |
+| 去重后 | 59021 |
 | TCP 可达 | 3000 |
-| 真实可用 | 13 |
-| 真测通过率 | 0.4% |
-| Verified 输出 | 13 |
-| Global 输出 | 15 |
-| All 输出 | 59858 |
+| 真实可用 | 96 |
+| 真测通过率 | 3.2% |
+| Verified 输出 | 96 |
+| Global 输出 | 102 |
+| All 输出 | 59021 |
 
 > 输出保护：无。完整报告见 `output/health_report.md`、`output/stats.json`。
 
@@ -342,20 +342,20 @@ MIT
 
 | 评分 | 协议 | 延迟(ms) | 来源 |
 | --- | --- | --- | --- |
-| 76.18 | vless | 357.7 | dragon |
-| 75.96 | shadowsocks | 230.8 | dragon |
-| 75.94 | shadowsocks | 231.5 | dragon |
-| 75.77 | shadowsocks | 238.6 | dragon |
-| 75.64 | shadowsocks | 254.2 | dragon |
+| 76.97 | hysteria2 | 200.6 | dragon |
+| 76.47 | shadowsocks | 205.6 | dragon |
+| 76.28 | shadowsocks | 192.0 | dragon |
+| 75.92 | hysteria2 | 229.7 | dragon |
+| 75.43 | shadowsocks | 229.2 | dragon |
 
 ### Top 来源质量
 
 | 来源 | 评分 | 测试数 | 建议 |
 | --- | --- | --- | --- |
-| ermaozi | 0.871 | 17 | prefer |
-| dragon | 0.819 | 259 | prefer |
-| mheidari-all | 0.391 | 2 | observe |
+| ermaozi | 0.974 | 44 | prefer |
+| dragon | 0.75 | 347 | prefer |
 | xiaoji235-airport-v2ray-all | 0.335 | 1 | observe |
+| ripaojiedian-freenode | 0.256 | 1 | observe |
 | 10ium-ScrapeCategorize-Vless | 0.255 | 0 | observe |
 
 <!-- AUTONODES_STATS_END -->
