@@ -2,416 +2,354 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: '[144.0ms +/-90ms] 🇨🇦 Montréal 1'
-  server: 184.107.106.77
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: '[213.8ms +/-553ms] http-172.64.69.89'
-  server: 172.64.69.89
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[224.8ms +/-564ms] http-172.64.68.89'
+- name: '[216.5ms +/-496ms] http-172.64.68.89'
   server: 172.64.68.89
   port: 443
   type: http
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 [265.8ms +/-672ms] 🇺🇸US-198.98.53.130-0306
-  server: 198.98.53.130
+- name: '[221.4ms +/-534ms] http-172.64.69.89'
+  server: 172.64.69.89
   port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[294.8ms +/-602ms] http-45.150.164.18'
+  server: 45.150.164.18
+  port: 8443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[369.3ms +/-551ms] 🇯🇵 Tokyo 4'
+  server: 172.237.13.73
+  port: 1080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
+  password: 86d13a1c9e334f6b9e0373de70c51847
   udp: true
-- name: '[270.6ms +/-645ms] United'
-  server: 38.91.100.39
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[275.9ms +/-711ms] United'
+- name: '[407.1ms +/-687ms] United'
   server: 45.86.51.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[277.8ms +/-676ms] United'
-  server: 193.151.163.18
+- name: '[408.2ms +/-687ms] United'
+  server: 185.230.230.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[290.8ms +/-670ms] [✅]'
-  server: 38.22.17.214
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[294.8ms +/-677ms] @V2rayNGVPN'
-  server: 185.215.132.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[295.2ms +/-690ms] United'
-  server: 149.40.57.138
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[297.4ms +/-682ms] 🇺🇸US-38.121.43.18-0209'
-  server: 38.121.43.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 [298.4ms +/-835ms] United
-  server: 216.106.178.169
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 [299.0ms +/-611ms] United
-  server: 67.220.73.247
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DGjtV63aPW3E
-  udp: true
-- name: '[302.3ms +/-707ms] 🇺🇸 Buffalo'
+- name: '[410.3ms +/-736ms] 🇺🇸 Buffalo'
   server: 198.46.171.187
   port: 23331
   type: ss
   cipher: chacha20-ietf-poly1305
   password: A6034C4106C14A54EBB79A3F9B843297
   udp: true
-- name: '[304.9ms +/-720ms] [✅]'
-  server: 38.91.107.57
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[307.2ms +/-731ms] 🇺🇸US-162.251.62.31-0231'
-  server: 162.251.62.31
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[325.4ms +/-785ms] 🇺🇸 Miami 1'
-  server: 66.163.125.120
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[338.3ms +/-295ms] 🇳🇱 Amsterdam 2'
-  server: 213.176.16.147
-  port: 1080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
-  udp: true
-- name: '[352.9ms +/-894ms] http-198.44.157.19'
-  server: 198.44.157.19
-  port: 9443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[357.2ms +/-886ms] 𔒰‎ ＳＥＧＡＲＯ'
-  server: 134.195.198.163
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
-  udp: true
-- name: '[358.9ms +/-873ms] United'
-  server: 15.204.246.108
-  port: 8881
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: '[364.3ms +/-933ms] United'
-  server: 40.160.86.43
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: '[369.9ms +/-913ms] 🇺🇸US-15.204.233.41-0280'
-  server: 15.204.233.41
-  port: 8882
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: '[371.2ms +/-907ms] 🇺🇸US-38.22.17.219-0220'
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[376.4ms +/-974ms] 🇨🇦CA_3|238KB/s|M003-260806(…)'
+- name: '[416.8ms +/-845ms] 🇨🇦CA_3|238KB/s|M003-260806(…)'
   server: 15.235.121.109
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: bel7vxco6e742k9y
   udp: true
-- name: '[376.7ms +/-939ms] 🇺🇸US-149.40.57.133-0271'
-  server: 149.40.57.133
+- name: '[421.2ms +/-862ms] 🇺🇸'
+  server: 200.102.179.179
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇺🇸 [435.6ms +/-1019ms] United
+  server: 38.128.66.32
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[379.2ms +/-917ms] 🇺🇸US-38.121.43.231-0210'
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[379.3ms +/-404ms] [✅]'
-  server: jp.sth-outline.giize.com
-  port: 1081
+- name: '[448.3ms +/-920ms] United'
+  server: 38.99.82.34
+  port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JGDTowVz1zQjcA3II5u6mA
+  password: TyWIy6paiFUX
   udp: true
-- name: '[385.9ms +/-951ms] [✅]'
-  server: 167.88.63.39
+- name: '[461.2ms +/-398ms] 🇭🇰_HK_香港_IPV4'
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: 🇺🇸 [490.5ms +/-1019ms] United
+  server: 84.20.27.183
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[387.5ms +/-479ms] JP-014 Channel id: @Shadow(…)'
-  server: 8.216.7.48
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: '[400.0ms +/-1012ms] [✅]'
-  server: 38.91.107.19
+- name: '[490.7ms +/-1126ms] United'
+  server: 149.40.57.138
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[436.9ms +/-892ms] United'
-  server: 15.204.247.244
-  port: 4444
+- name: '[504.9ms +/-585ms] 台湾3|@ripaojiedian'
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: '[516.1ms +/-1045ms] United'
+  server: 15.204.246.111
+  port: 5498
   type: ss
   cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  password: lGqs95QkFHo2NV
   udp: true
-- name: '[441.7ms +/-1174ms] 🇨🇦 Beauharnois 1'
+- name: '[516.6ms +/-973ms] http-149.88.21.129'
+  server: 149.88.21.129
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[516.9ms +/-380ms] 🇹🇼6@exclavevpn'
+  server: 111.247.41.5
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  sni: 111.247.41.5
+  skip-cert-verify: true
+- name: '[519.9ms +/-1159ms] 🇨🇦 Beauharnois 1'
   server: 54.39.96.233
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: gpw3chbi1bquce0s
   udp: true
-- name: '[450.0ms +/-774ms] 🇬🇧GB-82.38.31.187-0216'
-  server: 82.38.31.187
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: '[451.0ms +/-793ms] 🔒'
-  server: 82.38.31.156
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: '[453.7ms +/-765ms] 🇬🇧GB-82.38.31.47-0257'
-  server: 82.38.31.47
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: '[472.9ms +/-909ms] 𔒰‎ ＳＥＧＡＲＯ'
-  server: 132.243.167.204
-  port: 443
-  type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: ch.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
-- name: '[475.8ms +/-814ms] 🇬🇧GB-82.38.31.191-0184'
-  server: 82.38.31.191
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: '[482.3ms +/-775ms] Rose | 🇳🇱 NL | SS | 407'
-  server: 82.38.31.204
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: '[494.8ms +/-932ms] 🇬🇧GB-82.38.31.216-0197'
-  server: 82.38.31.216
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: '[498.7ms +/-888ms] AutoAiVPN6308251'
-  server: 8.209.117.187
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: '[500.0ms +/-1112ms] http-38.95.111.226'
-  server: 38.95.111.226
-  port: 9443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[502.1ms +/-837ms] 𔒰‎ ＳＥＧＡＲＯ'
-  server: 136.148.77.250
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: '[503.3ms +/-990ms] 𔒰‎ ＳＥＧＡＲＯ'
-  server: 31.56.187.52
-  port: 443
-  type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: ex.physics.rest
-  skip-cert-verify: true
-- name: '[503.4ms +/-903ms] 🇮🇹IT-202.50.253.45-0213'
-  server: 202.50.253.45
+- name: '[520.2ms +/-643ms] 🇸🇬SG-149.88.107.74-0227'
+  server: 149.88.107.74
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[506.3ms +/-932ms] AutoAiVPN3567026'
-  server: 8.220.81.25
+- name: '[520.7ms +/-1358ms] ✅95@oneclickvpnkeys'
+  server: dl1-us.freeconnect.link
+  port: 9251
+  type: http
+  username: freeuser1
+  password: freeuser1
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 [542.9ms +/-1241ms] United
+  server: 67.220.73.247
   port: 443
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
   udp: true
-- name: '[507.5ms +/-964ms] 🛡️+Белый+список+РФ+#04+•+H(…)'
-  server: ch.alderfield.apruxdomain.xyz
-  port: 443
-  type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: ch.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
-- name: '[512.0ms +/-941ms] 🇮🇹IT-202.50.253.27-0191'
+- name: '[590.1ms +/-996ms] 🇮🇹IT-202.50.253.27-0191'
   server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[512.8ms +/-934ms] 🇮🇹IT-202.50.253.63-0195'
-  server: 202.50.253.63
-  port: 19999
+- name: '[591.4ms +/-1019ms] AutoAiVPN3567010'
+  server: 47.245.173.25
+  port: 443
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '[513.8ms +/-950ms] 🇮🇹IT-202.50.253.72-0198'
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[514.0ms +/-979ms] 🇬🇧GB-82.38.31.180-0194'
-  server: 82.38.31.180
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: '[514.2ms +/-928ms] 🇮🇹IT-202.50.253.99-0186'
+- name: '[592.2ms +/-1004ms] 🇮🇹IT-202.50.253.99-0186'
   server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[515.4ms +/-948ms] 🇮🇹IT-202.50.253.18-0183'
-  server: 202.50.253.18
-  port: 19999
+- name: '[592.9ms +/-1032ms] Germany'
+  server: 8.211.56.98
+  port: 443
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '[515.9ms +/-928ms] 🇮🇹IT-202.50.253.90-0175'
+- name: '[593.3ms +/-1000ms] 🇮🇹IT-202.50.253.90-0175'
   server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[516.4ms +/-488ms] 🇸🇬SG-149.88.106.74-0242'
-  server: 149.88.106.74
+- name: '[593.7ms +/-1007ms] 🇮🇹IT-202.50.253.63-0195'
+  server: 202.50.253.63
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[517.8ms +/-963ms] 🇮🇹IT-202.50.253.36-0177'
+- name: '[594.1ms +/-1042ms] 🇩🇪 Frankfurt am Main 20'
+  server: 47.91.77.165
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[595.2ms +/-1022ms] 🇨🇭CH-186.190.215.251-0219'
+  server: 186.190.215.251
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[596.3ms +/-1010ms] 🇮🇹IT-202.50.253.45-0213'
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[597.1ms +/-998ms] AutoAiVPN3567023'
+  server: 47.254.175.2
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[598.9ms +/-1023ms] 🇮🇹IT-202.50.253.72-0198'
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[599.8ms +/-1012ms] 🇮🇹IT-202.50.253.18-0183'
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[600.4ms +/-1029ms] 🇮🇹IT-202.50.253.36-0177'
   server: 202.50.253.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[519.6ms +/-1041ms] 🇦🇪AE-151.241.19.36-0171'
-  server: 151.241.19.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[524.0ms +/-961ms] 🇮🇹IT-202.50.253.81-0202'
+- name: '[601.7ms +/-1030ms] 🇮🇹IT-202.50.253.81-0202'
   server: 202.50.253.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 [535.7ms +/-1007ms] 🇨🇭CH-79.127.184.104-0324
-  server: 79.127.184.104
+- name: '[604.3ms +/-979ms] 🇩🇪 Germany Frankfurt am Ma(…)'
+  server: 107.151.141.229
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: '[606.6ms +/-1039ms] 🇮🇹IT-202.50.253.54-0196'
+  server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[538.5ms +/-866ms] http-84.17.47.147'
+- name: '[607.2ms +/-1033ms] 🇨🇭'
+  server: 23.166.88.189
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[615.2ms +/-1140ms] 🇩🇪'
+  server: 185.176.204.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[615.6ms +/-1037ms] Germany'
+  server: 8.209.80.18
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[616.4ms +/-1468ms] 🇺🇸US-149.40.57.133-0271'
+  server: 149.40.57.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[617.3ms +/-1013ms] AutoAiVPN3567026'
+  server: 8.220.81.25
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[622.0ms +/-1040ms] AutoAiVPN6308251'
+  server: 8.209.117.187
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[625.3ms +/-1034ms] AutoAiVPN3567022'
+  server: 47.254.169.3
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[628.9ms +/-1005ms] Rose | 🇳🇱 NL | SS | 809'
+  server: 108.181.124.226
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+  udp: true
+- name: '[634.1ms +/-1001ms] AutoAiVPN4441829'
+  server: 8.209.73.203
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[645.9ms +/-1238ms] Rose | 🇩🇪 DE | HYSTERIA2 (…)'
+  server: 177.3.221.167
+  port: 443
+  type: hysteria2
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
+- name: '[652.7ms +/-619ms] 🇹🇼 🇨🇳 台湾 | TWN'
+  server: theme.lovehk.xyz
+  port: 443
+  type: anytls
+  password: 4c5cde65-1d74-4657-9813-85fa09d0107f
+  sni: theme.lovehk.xyz
+  skip-cert-verify: true
+- name: '[658.2ms +/-1520ms] United'
+  server: 40.160.86.43
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: '[659.2ms +/-972ms] http-84.17.47.147'
   server: 84.17.47.147
   port: 9002
   type: http
@@ -419,117 +357,22 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: '[547.2ms +/-859ms] http-149.36.50.1'
-  server: 149.36.50.1
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[553.0ms +/-1142ms] 🇦🇪AE-151.241.19.29-0172'
-  server: 151.241.19.29
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[558.0ms +/-925ms] http-212.102.63.31'
-  server: 212.102.63.31
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[559.8ms +/-862ms] http-158.173.154.5'
-  server: 158.173.154.5
+- name: '[668.4ms +/-983ms] http-84.17.47.148'
+  server: 84.17.47.148
   port: 9002
   type: http
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
-- name: '[569.9ms +/-824ms] http-158.173.154.4'
-  server: 158.173.154.4
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: 🇳🇱 [579.0ms +/-1151ms] 𔒰‎ ＳＥＧＡＲＯ
-  server: 5.129.235.85
-  port: 443
-  type: hysteria2
-  password: gf1:gfhysteria2024
-  sni: vk.com
-  skip-cert-verify: true
-- name: '[596.5ms +/-1138ms] 🇦🇹AT-152.53.1.57-0287'
-  server: 152.53.1.57
-  port: 8388
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: '[599.2ms +/-1222ms] AutoAiVPN3567024'
-  server: 47.91.74.232
+- name: '[669.2ms +/-1091ms] Germany'
+  server: 47.254.143.169
   port: 443
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '[605.6ms +/-1072ms] http-149.36.51.129'
-  server: 149.36.51.129
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[606.1ms +/-1262ms] 🇫🇷'
-  server: 79.137.99.183
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[610.3ms +/-1208ms] 🇨🇭'
-  server: 23.166.88.189
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[627.7ms +/-1090ms] http-84.17.47.123'
-  server: 84.17.47.123
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[633.2ms +/-1059ms] http-152.233.16.174'
-  server: 152.233.16.174
-  port: 9443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[647.5ms +/-1144ms] http-84.17.47.124'
-  server: 84.17.47.124
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: 🇳🇱 [654.7ms +/-1165ms] 🇬🇧GB-82.38.31.206-0212
-  server: 82.38.31.206
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: '[664.4ms +/-1245ms] http-84.17.47.149'
-  server: 84.17.47.149
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[666.0ms +/-932ms] 🇸🇬SG-149.88.107.47-0238'
-  server: 149.88.107.47
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[679.3ms +/-1301ms] http-84.17.47.125'
+- name: '[670.4ms +/-1001ms] http-84.17.47.125'
   server: 84.17.47.125
   port: 9002
   type: http
@@ -537,367 +380,479 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: '[684.0ms +/-1481ms] 𔒰‎ ＳＥＧＡＲＯ'
-  server: 31.58.118.183
+- name: '[672.5ms +/-951ms] http-158.173.154.1'
+  server: 158.173.154.1
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[675.6ms +/-1090ms] United'
+  server: 15.204.247.244
+  port: 4444
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: '[688.3ms +/-1008ms] http-158.173.154.4'
+  server: 158.173.154.4
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[693.9ms +/-1284ms] AutoAiVPN4441812'
+  server: 8.209.106.54
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[695.7ms +/-955ms] Rose | 🇩🇪 DE | SS | 1626'
+  server: 47.91.91.123
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[701.9ms +/-1088ms] http-54.93.37.151'
+  server: 54.93.37.151
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[703.7ms +/-1295ms] 🇦🇹AT-152.53.1.57-0287'
+  server: 152.53.1.57
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: '[705.3ms +/-1060ms] http-158.173.154.5'
+  server: 158.173.154.5
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[707.7ms +/-1022ms] http-149.36.51.129'
+  server: 149.36.51.129
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[710.9ms +/-1246ms] AutoAiVPN3567024'
+  server: 47.91.74.232
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: '[713.4ms +/-1174ms] http-212.102.63.31'
+  server: 212.102.63.31
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[714.9ms +/-1629ms] United'
+  server: 135.148.42.13
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇳🇱 [725.9ms +/-1153ms] 𔒰‎ ＳＥＧＡＲＯ
+  server: 5.129.235.85
   port: 443
   type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
+  password: gf1:gfhysteria2024
+  sni: vk.com
   skip-cert-verify: true
-- name: '[724.7ms +/-1173ms] http-193.176.84.26'
-  server: 193.176.84.26
+- name: '[735.6ms +/-1216ms] http-149.88.96.12'
+  server: 149.88.96.12
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[748.6ms +/-1231ms] 🇨🇭CH-23.166.88.127-0236'
+  server: 23.166.88.127
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[758.6ms +/-1250ms] http-149.36.50.1'
+  server: 149.36.50.1
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[766.1ms +/-1118ms] http-84.17.47.123'
+  server: 84.17.47.123
   port: 9002
   type: http
   tls: true
   skip-cert-verify: true
-- name: '[735.1ms +/-1188ms] http-193.176.84.36'
-  server: 193.176.84.36
+- name: '[767.1ms +/-1125ms] http-84.17.47.124'
+  server: 84.17.47.124
   port: 9002
   type: http
   tls: true
   skip-cert-verify: true
-- name: '[749.6ms +/-1242ms] http-193.176.84.27'
-  server: 193.176.84.27
+- name: '[771.9ms +/-1136ms] http-84.17.47.149'
+  server: 84.17.47.149
   port: 9002
   type: http
   tls: true
   skip-cert-verify: true
-- name: '[773.5ms +/-1313ms] http-193.176.84.34'
-  server: 193.176.84.34
-  port: 9002
+- name: '[772.1ms +/-1009ms] Germany'
+  server: 193.108.116.98
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[795.9ms +/-1289ms] http-149.36.51.161'
+  server: 149.36.51.161
+  port: 9443
   type: http
   tls: true
   skip-cert-verify: true
-- name: '[775.0ms +/-1114ms] http-193.176.84.25'
-  server: 193.176.84.25
-  port: 9002
+- name: '[805.4ms +/-1330ms] http-152.233.16.174'
+  server: 152.233.16.174
+  port: 9443
   type: http
   tls: true
   skip-cert-verify: true
-- name: '[782.4ms +/-1324ms] http-193.176.84.24'
+- name: '[867.0ms +/-1349ms] http-193.176.84.24'
   server: 193.176.84.24
   port: 9002
   type: http
   tls: true
   skip-cert-verify: true
-- name: '[802.5ms +/-1426ms] http-87.120.103.242'
+- name: '[867.0ms +/-799ms] 🇹🇼_TW_台湾_IPV4'
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: '[873.1ms +/-1571ms] http-146.70.123.98'
+  server: 146.70.123.98
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[877.7ms +/-1558ms] http-87.98.174.157'
+  server: 87.98.174.157
+  port: 6103
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[925.5ms +/-1451ms] http-87.120.103.242'
   server: 87.120.103.242
   port: 443
   type: http
   tls: true
   skip-cert-verify: true
-- name: '[810.2ms +/-1490ms] http-109.204.88.17'
-  server: 109.204.88.17
+- name: '[995.9ms +/-1632ms] 🇿🇦ZA-102.133.165.160-0270'
+  server: 102.133.165.160
+  port: 16233
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  udp: true
+- name: '[1035.7ms +/-1085ms] http-149.22.85.65'
+  server: 149.22.85.65
   port: 443
   type: http
   tls: true
   skip-cert-verify: true
-- name: '[820.8ms +/-1466ms] http-193.176.84.40'
-  server: 193.176.84.40
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[825.1ms +/-1460ms] http-193.176.84.31'
-  server: 193.176.84.31
-  port: 9002
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
+- name: '[1314.0ms +/-2602ms] 🇿🇦ZA-102.37.156.224-0269'
+  server: 102.37.156.224
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: '[1723.9ms +/-4443ms] 𔒰‎ ＳＥＧＡＲＯ'
+  server: 134.195.198.163
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  udp: true
 proxy-groups:
 - name: 🚀 Proxy
   type: select
   proxies:
   - ♻️ Auto
   - 其他
-  - 🇳🇱 荷兰
   - 🇺🇸 美国
-  - '[144.0ms +/-90ms] 🇨🇦 Montréal 1'
-  - '[213.8ms +/-553ms] http-172.64.69.89'
-  - '[224.8ms +/-564ms] http-172.64.68.89'
-  - 🇺🇸 [265.8ms +/-672ms] 🇺🇸US-198.98.53.130-0306
-  - '[270.6ms +/-645ms] United'
-  - '[275.9ms +/-711ms] United'
-  - '[277.8ms +/-676ms] United'
-  - '[290.8ms +/-670ms] [✅]'
-  - '[294.8ms +/-677ms] @V2rayNGVPN'
-  - '[295.2ms +/-690ms] United'
-  - '[297.4ms +/-682ms] 🇺🇸US-38.121.43.18-0209'
-  - 🇺🇸 [298.4ms +/-835ms] United
-  - 🇺🇸 [299.0ms +/-611ms] United
-  - '[302.3ms +/-707ms] 🇺🇸 Buffalo'
-  - '[304.9ms +/-720ms] [✅]'
-  - '[307.2ms +/-731ms] 🇺🇸US-162.251.62.31-0231'
-  - '[325.4ms +/-785ms] 🇺🇸 Miami 1'
-  - '[338.3ms +/-295ms] 🇳🇱 Amsterdam 2'
-  - '[352.9ms +/-894ms] http-198.44.157.19'
-  - '[357.2ms +/-886ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[358.9ms +/-873ms] United'
-  - '[364.3ms +/-933ms] United'
-  - '[369.9ms +/-913ms] 🇺🇸US-15.204.233.41-0280'
-  - '[371.2ms +/-907ms] 🇺🇸US-38.22.17.219-0220'
-  - '[376.4ms +/-974ms] 🇨🇦CA_3|238KB/s|M003-260806(…)'
-  - '[376.7ms +/-939ms] 🇺🇸US-149.40.57.133-0271'
-  - '[379.2ms +/-917ms] 🇺🇸US-38.121.43.231-0210'
-  - '[379.3ms +/-404ms] [✅]'
-  - '[385.9ms +/-951ms] [✅]'
-  - '[387.5ms +/-479ms] JP-014 Channel id: @Shadow(…)'
-  - '[400.0ms +/-1012ms] [✅]'
-  - '[436.9ms +/-892ms] United'
-  - '[441.7ms +/-1174ms] 🇨🇦 Beauharnois 1'
-  - '[450.0ms +/-774ms] 🇬🇧GB-82.38.31.187-0216'
-  - '[451.0ms +/-793ms] 🔒'
-  - '[453.7ms +/-765ms] 🇬🇧GB-82.38.31.47-0257'
-  - '[472.9ms +/-909ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[475.8ms +/-814ms] 🇬🇧GB-82.38.31.191-0184'
-  - '[482.3ms +/-775ms] Rose | 🇳🇱 NL | SS | 407'
-  - '[494.8ms +/-932ms] 🇬🇧GB-82.38.31.216-0197'
-  - '[498.7ms +/-888ms] AutoAiVPN6308251'
-  - '[500.0ms +/-1112ms] http-38.95.111.226'
-  - '[502.1ms +/-837ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[503.3ms +/-990ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[503.4ms +/-903ms] 🇮🇹IT-202.50.253.45-0213'
-  - '[506.3ms +/-932ms] AutoAiVPN3567026'
-  - '[507.5ms +/-964ms] 🛡️+Белый+список+РФ+#04+•+H(…)'
-  - '[512.0ms +/-941ms] 🇮🇹IT-202.50.253.27-0191'
-  - '[512.8ms +/-934ms] 🇮🇹IT-202.50.253.63-0195'
-  - '[513.8ms +/-950ms] 🇮🇹IT-202.50.253.72-0198'
-  - '[514.0ms +/-979ms] 🇬🇧GB-82.38.31.180-0194'
-  - '[514.2ms +/-928ms] 🇮🇹IT-202.50.253.99-0186'
-  - '[515.4ms +/-948ms] 🇮🇹IT-202.50.253.18-0183'
-  - '[515.9ms +/-928ms] 🇮🇹IT-202.50.253.90-0175'
-  - '[516.4ms +/-488ms] 🇸🇬SG-149.88.106.74-0242'
-  - '[517.8ms +/-963ms] 🇮🇹IT-202.50.253.36-0177'
-  - '[519.6ms +/-1041ms] 🇦🇪AE-151.241.19.36-0171'
-  - '[524.0ms +/-961ms] 🇮🇹IT-202.50.253.81-0202'
-  - 🇨🇭 [535.7ms +/-1007ms] 🇨🇭CH-79.127.184.104-0324
-  - '[538.5ms +/-866ms] http-84.17.47.147'
-  - '[547.2ms +/-859ms] http-149.36.50.1'
-  - '[553.0ms +/-1142ms] 🇦🇪AE-151.241.19.29-0172'
-  - '[558.0ms +/-925ms] http-212.102.63.31'
-  - '[559.8ms +/-862ms] http-158.173.154.5'
-  - '[569.9ms +/-824ms] http-158.173.154.4'
-  - 🇳🇱 [579.0ms +/-1151ms] 𔒰‎ ＳＥＧＡＲＯ
-  - '[596.5ms +/-1138ms] 🇦🇹AT-152.53.1.57-0287'
-  - '[599.2ms +/-1222ms] AutoAiVPN3567024'
-  - '[605.6ms +/-1072ms] http-149.36.51.129'
-  - '[606.1ms +/-1262ms] 🇫🇷'
-  - '[610.3ms +/-1208ms] 🇨🇭'
-  - '[627.7ms +/-1090ms] http-84.17.47.123'
-  - '[633.2ms +/-1059ms] http-152.233.16.174'
-  - '[647.5ms +/-1144ms] http-84.17.47.124'
-  - 🇳🇱 [654.7ms +/-1165ms] 🇬🇧GB-82.38.31.206-0212
-  - '[664.4ms +/-1245ms] http-84.17.47.149'
-  - '[666.0ms +/-932ms] 🇸🇬SG-149.88.107.47-0238'
-  - '[679.3ms +/-1301ms] http-84.17.47.125'
-  - '[684.0ms +/-1481ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[724.7ms +/-1173ms] http-193.176.84.26'
-  - '[735.1ms +/-1188ms] http-193.176.84.36'
-  - '[749.6ms +/-1242ms] http-193.176.84.27'
-  - '[773.5ms +/-1313ms] http-193.176.84.34'
-  - '[775.0ms +/-1114ms] http-193.176.84.25'
-  - '[782.4ms +/-1324ms] http-193.176.84.24'
-  - '[802.5ms +/-1426ms] http-87.120.103.242'
-  - '[810.2ms +/-1490ms] http-109.204.88.17'
-  - '[820.8ms +/-1466ms] http-193.176.84.40'
-  - '[825.1ms +/-1460ms] http-193.176.84.31'
+  - '[216.5ms +/-496ms] http-172.64.68.89'
+  - '[221.4ms +/-534ms] http-172.64.69.89'
+  - '[294.8ms +/-602ms] http-45.150.164.18'
+  - '[369.3ms +/-551ms] 🇯🇵 Tokyo 4'
+  - '[407.1ms +/-687ms] United'
+  - '[408.2ms +/-687ms] United'
+  - '[410.3ms +/-736ms] 🇺🇸 Buffalo'
+  - '[416.8ms +/-845ms] 🇨🇦CA_3|238KB/s|M003-260806(…)'
+  - '[421.2ms +/-862ms] 🇺🇸'
+  - 🇺🇸 [435.6ms +/-1019ms] United
+  - '[448.3ms +/-920ms] United'
+  - '[461.2ms +/-398ms] 🇭🇰_HK_香港_IPV4'
+  - 🇺🇸 [490.5ms +/-1019ms] United
+  - '[490.7ms +/-1126ms] United'
+  - '[504.9ms +/-585ms] 台湾3|@ripaojiedian'
+  - '[516.1ms +/-1045ms] United'
+  - '[516.6ms +/-973ms] http-149.88.21.129'
+  - '[516.9ms +/-380ms] 🇹🇼6@exclavevpn'
+  - '[519.9ms +/-1159ms] 🇨🇦 Beauharnois 1'
+  - '[520.2ms +/-643ms] 🇸🇬SG-149.88.107.74-0227'
+  - '[520.7ms +/-1358ms] ✅95@oneclickvpnkeys'
+  - 🇺🇸 [542.9ms +/-1241ms] United
+  - '[590.1ms +/-996ms] 🇮🇹IT-202.50.253.27-0191'
+  - '[591.4ms +/-1019ms] AutoAiVPN3567010'
+  - '[592.2ms +/-1004ms] 🇮🇹IT-202.50.253.99-0186'
+  - '[592.9ms +/-1032ms] Germany'
+  - '[593.3ms +/-1000ms] 🇮🇹IT-202.50.253.90-0175'
+  - '[593.7ms +/-1007ms] 🇮🇹IT-202.50.253.63-0195'
+  - '[594.1ms +/-1042ms] 🇩🇪 Frankfurt am Main 20'
+  - '[595.2ms +/-1022ms] 🇨🇭CH-186.190.215.251-0219'
+  - '[596.3ms +/-1010ms] 🇮🇹IT-202.50.253.45-0213'
+  - '[597.1ms +/-998ms] AutoAiVPN3567023'
+  - '[598.9ms +/-1023ms] 🇮🇹IT-202.50.253.72-0198'
+  - '[599.8ms +/-1012ms] 🇮🇹IT-202.50.253.18-0183'
+  - '[600.4ms +/-1029ms] 🇮🇹IT-202.50.253.36-0177'
+  - '[601.7ms +/-1030ms] 🇮🇹IT-202.50.253.81-0202'
+  - '[604.3ms +/-979ms] 🇩🇪 Germany Frankfurt am Ma(…)'
+  - '[606.6ms +/-1039ms] 🇮🇹IT-202.50.253.54-0196'
+  - '[607.2ms +/-1033ms] 🇨🇭'
+  - '[615.2ms +/-1140ms] 🇩🇪'
+  - '[615.6ms +/-1037ms] Germany'
+  - '[616.4ms +/-1468ms] 🇺🇸US-149.40.57.133-0271'
+  - '[617.3ms +/-1013ms] AutoAiVPN3567026'
+  - '[622.0ms +/-1040ms] AutoAiVPN6308251'
+  - '[625.3ms +/-1034ms] AutoAiVPN3567022'
+  - '[628.9ms +/-1005ms] Rose | 🇳🇱 NL | SS | 809'
+  - '[634.1ms +/-1001ms] AutoAiVPN4441829'
+  - '[645.9ms +/-1238ms] Rose | 🇩🇪 DE | HYSTERIA2 (…)'
+  - '[652.7ms +/-619ms] 🇹🇼 🇨🇳 台湾 | TWN'
+  - '[658.2ms +/-1520ms] United'
+  - '[659.2ms +/-972ms] http-84.17.47.147'
+  - '[668.4ms +/-983ms] http-84.17.47.148'
+  - '[669.2ms +/-1091ms] Germany'
+  - '[670.4ms +/-1001ms] http-84.17.47.125'
+  - '[672.5ms +/-951ms] http-158.173.154.1'
+  - '[675.6ms +/-1090ms] United'
+  - '[688.3ms +/-1008ms] http-158.173.154.4'
+  - '[693.9ms +/-1284ms] AutoAiVPN4441812'
+  - '[695.7ms +/-955ms] Rose | 🇩🇪 DE | SS | 1626'
+  - '[701.9ms +/-1088ms] http-54.93.37.151'
+  - '[703.7ms +/-1295ms] 🇦🇹AT-152.53.1.57-0287'
+  - '[705.3ms +/-1060ms] http-158.173.154.5'
+  - '[707.7ms +/-1022ms] http-149.36.51.129'
+  - '[710.9ms +/-1246ms] AutoAiVPN3567024'
+  - '[713.4ms +/-1174ms] http-212.102.63.31'
+  - '[714.9ms +/-1629ms] United'
+  - 🇳🇱 [725.9ms +/-1153ms] 𔒰‎ ＳＥＧＡＲＯ
+  - '[735.6ms +/-1216ms] http-149.88.96.12'
+  - '[748.6ms +/-1231ms] 🇨🇭CH-23.166.88.127-0236'
+  - '[758.6ms +/-1250ms] http-149.36.50.1'
+  - '[766.1ms +/-1118ms] http-84.17.47.123'
+  - '[767.1ms +/-1125ms] http-84.17.47.124'
+  - '[771.9ms +/-1136ms] http-84.17.47.149'
+  - '[772.1ms +/-1009ms] Germany'
+  - '[795.9ms +/-1289ms] http-149.36.51.161'
+  - '[805.4ms +/-1330ms] http-152.233.16.174'
+  - '[867.0ms +/-1349ms] http-193.176.84.24'
+  - '[867.0ms +/-799ms] 🇹🇼_TW_台湾_IPV4'
+  - '[873.1ms +/-1571ms] http-146.70.123.98'
+  - '[877.7ms +/-1558ms] http-87.98.174.157'
+  - '[925.5ms +/-1451ms] http-87.120.103.242'
+  - '[995.9ms +/-1632ms] 🇿🇦ZA-102.133.165.160-0270'
+  - '[1035.7ms +/-1085ms] http-149.22.85.65'
+  - '[1314.0ms +/-2602ms] 🇿🇦ZA-102.37.156.224-0269'
+  - '[1723.9ms +/-4443ms] 𔒰‎ ＳＥＧＡＲＯ'
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - '[144.0ms +/-90ms] 🇨🇦 Montréal 1'
-  - '[213.8ms +/-553ms] http-172.64.69.89'
-  - '[224.8ms +/-564ms] http-172.64.68.89'
-  - 🇺🇸 [265.8ms +/-672ms] 🇺🇸US-198.98.53.130-0306
-  - '[270.6ms +/-645ms] United'
-  - '[275.9ms +/-711ms] United'
-  - '[277.8ms +/-676ms] United'
-  - '[290.8ms +/-670ms] [✅]'
-  - '[294.8ms +/-677ms] @V2rayNGVPN'
-  - '[295.2ms +/-690ms] United'
-  - '[297.4ms +/-682ms] 🇺🇸US-38.121.43.18-0209'
-  - 🇺🇸 [298.4ms +/-835ms] United
-  - 🇺🇸 [299.0ms +/-611ms] United
-  - '[302.3ms +/-707ms] 🇺🇸 Buffalo'
-  - '[304.9ms +/-720ms] [✅]'
-  - '[307.2ms +/-731ms] 🇺🇸US-162.251.62.31-0231'
-  - '[325.4ms +/-785ms] 🇺🇸 Miami 1'
-  - '[338.3ms +/-295ms] 🇳🇱 Amsterdam 2'
-  - '[352.9ms +/-894ms] http-198.44.157.19'
-  - '[357.2ms +/-886ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[358.9ms +/-873ms] United'
-  - '[364.3ms +/-933ms] United'
-  - '[369.9ms +/-913ms] 🇺🇸US-15.204.233.41-0280'
-  - '[371.2ms +/-907ms] 🇺🇸US-38.22.17.219-0220'
-  - '[376.4ms +/-974ms] 🇨🇦CA_3|238KB/s|M003-260806(…)'
-  - '[376.7ms +/-939ms] 🇺🇸US-149.40.57.133-0271'
-  - '[379.2ms +/-917ms] 🇺🇸US-38.121.43.231-0210'
-  - '[379.3ms +/-404ms] [✅]'
-  - '[385.9ms +/-951ms] [✅]'
-  - '[387.5ms +/-479ms] JP-014 Channel id: @Shadow(…)'
-  - '[400.0ms +/-1012ms] [✅]'
-  - '[436.9ms +/-892ms] United'
-  - '[441.7ms +/-1174ms] 🇨🇦 Beauharnois 1'
-  - '[450.0ms +/-774ms] 🇬🇧GB-82.38.31.187-0216'
-  - '[451.0ms +/-793ms] 🔒'
-  - '[453.7ms +/-765ms] 🇬🇧GB-82.38.31.47-0257'
-  - '[472.9ms +/-909ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[475.8ms +/-814ms] 🇬🇧GB-82.38.31.191-0184'
-  - '[482.3ms +/-775ms] Rose | 🇳🇱 NL | SS | 407'
-  - '[494.8ms +/-932ms] 🇬🇧GB-82.38.31.216-0197'
-  - '[498.7ms +/-888ms] AutoAiVPN6308251'
-  - '[500.0ms +/-1112ms] http-38.95.111.226'
-  - '[502.1ms +/-837ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[503.3ms +/-990ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[503.4ms +/-903ms] 🇮🇹IT-202.50.253.45-0213'
-  - '[506.3ms +/-932ms] AutoAiVPN3567026'
-  - '[507.5ms +/-964ms] 🛡️+Белый+список+РФ+#04+•+H(…)'
-  - '[512.0ms +/-941ms] 🇮🇹IT-202.50.253.27-0191'
-  - '[512.8ms +/-934ms] 🇮🇹IT-202.50.253.63-0195'
-  - '[513.8ms +/-950ms] 🇮🇹IT-202.50.253.72-0198'
-  - '[514.0ms +/-979ms] 🇬🇧GB-82.38.31.180-0194'
-  - '[514.2ms +/-928ms] 🇮🇹IT-202.50.253.99-0186'
-  - '[515.4ms +/-948ms] 🇮🇹IT-202.50.253.18-0183'
-  - '[515.9ms +/-928ms] 🇮🇹IT-202.50.253.90-0175'
-  - '[516.4ms +/-488ms] 🇸🇬SG-149.88.106.74-0242'
-  - '[517.8ms +/-963ms] 🇮🇹IT-202.50.253.36-0177'
-  - '[519.6ms +/-1041ms] 🇦🇪AE-151.241.19.36-0171'
-  - '[524.0ms +/-961ms] 🇮🇹IT-202.50.253.81-0202'
-  - 🇨🇭 [535.7ms +/-1007ms] 🇨🇭CH-79.127.184.104-0324
-  - '[538.5ms +/-866ms] http-84.17.47.147'
-  - '[547.2ms +/-859ms] http-149.36.50.1'
-  - '[553.0ms +/-1142ms] 🇦🇪AE-151.241.19.29-0172'
-  - '[558.0ms +/-925ms] http-212.102.63.31'
-  - '[559.8ms +/-862ms] http-158.173.154.5'
-  - '[569.9ms +/-824ms] http-158.173.154.4'
-  - 🇳🇱 [579.0ms +/-1151ms] 𔒰‎ ＳＥＧＡＲＯ
-  - '[596.5ms +/-1138ms] 🇦🇹AT-152.53.1.57-0287'
-  - '[599.2ms +/-1222ms] AutoAiVPN3567024'
-  - '[605.6ms +/-1072ms] http-149.36.51.129'
-  - '[606.1ms +/-1262ms] 🇫🇷'
-  - '[610.3ms +/-1208ms] 🇨🇭'
-  - '[627.7ms +/-1090ms] http-84.17.47.123'
-  - '[633.2ms +/-1059ms] http-152.233.16.174'
-  - '[647.5ms +/-1144ms] http-84.17.47.124'
-  - 🇳🇱 [654.7ms +/-1165ms] 🇬🇧GB-82.38.31.206-0212
-  - '[664.4ms +/-1245ms] http-84.17.47.149'
-  - '[666.0ms +/-932ms] 🇸🇬SG-149.88.107.47-0238'
-  - '[679.3ms +/-1301ms] http-84.17.47.125'
-  - '[684.0ms +/-1481ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[724.7ms +/-1173ms] http-193.176.84.26'
-  - '[735.1ms +/-1188ms] http-193.176.84.36'
-  - '[749.6ms +/-1242ms] http-193.176.84.27'
-  - '[773.5ms +/-1313ms] http-193.176.84.34'
-  - '[775.0ms +/-1114ms] http-193.176.84.25'
-  - '[782.4ms +/-1324ms] http-193.176.84.24'
-  - '[802.5ms +/-1426ms] http-87.120.103.242'
-  - '[810.2ms +/-1490ms] http-109.204.88.17'
-  - '[820.8ms +/-1466ms] http-193.176.84.40'
-  - '[825.1ms +/-1460ms] http-193.176.84.31'
+  - '[216.5ms +/-496ms] http-172.64.68.89'
+  - '[221.4ms +/-534ms] http-172.64.69.89'
+  - '[294.8ms +/-602ms] http-45.150.164.18'
+  - '[369.3ms +/-551ms] 🇯🇵 Tokyo 4'
+  - '[407.1ms +/-687ms] United'
+  - '[408.2ms +/-687ms] United'
+  - '[410.3ms +/-736ms] 🇺🇸 Buffalo'
+  - '[416.8ms +/-845ms] 🇨🇦CA_3|238KB/s|M003-260806(…)'
+  - '[421.2ms +/-862ms] 🇺🇸'
+  - 🇺🇸 [435.6ms +/-1019ms] United
+  - '[448.3ms +/-920ms] United'
+  - '[461.2ms +/-398ms] 🇭🇰_HK_香港_IPV4'
+  - 🇺🇸 [490.5ms +/-1019ms] United
+  - '[490.7ms +/-1126ms] United'
+  - '[504.9ms +/-585ms] 台湾3|@ripaojiedian'
+  - '[516.1ms +/-1045ms] United'
+  - '[516.6ms +/-973ms] http-149.88.21.129'
+  - '[516.9ms +/-380ms] 🇹🇼6@exclavevpn'
+  - '[519.9ms +/-1159ms] 🇨🇦 Beauharnois 1'
+  - '[520.2ms +/-643ms] 🇸🇬SG-149.88.107.74-0227'
+  - '[520.7ms +/-1358ms] ✅95@oneclickvpnkeys'
+  - 🇺🇸 [542.9ms +/-1241ms] United
+  - '[590.1ms +/-996ms] 🇮🇹IT-202.50.253.27-0191'
+  - '[591.4ms +/-1019ms] AutoAiVPN3567010'
+  - '[592.2ms +/-1004ms] 🇮🇹IT-202.50.253.99-0186'
+  - '[592.9ms +/-1032ms] Germany'
+  - '[593.3ms +/-1000ms] 🇮🇹IT-202.50.253.90-0175'
+  - '[593.7ms +/-1007ms] 🇮🇹IT-202.50.253.63-0195'
+  - '[594.1ms +/-1042ms] 🇩🇪 Frankfurt am Main 20'
+  - '[595.2ms +/-1022ms] 🇨🇭CH-186.190.215.251-0219'
+  - '[596.3ms +/-1010ms] 🇮🇹IT-202.50.253.45-0213'
+  - '[597.1ms +/-998ms] AutoAiVPN3567023'
+  - '[598.9ms +/-1023ms] 🇮🇹IT-202.50.253.72-0198'
+  - '[599.8ms +/-1012ms] 🇮🇹IT-202.50.253.18-0183'
+  - '[600.4ms +/-1029ms] 🇮🇹IT-202.50.253.36-0177'
+  - '[601.7ms +/-1030ms] 🇮🇹IT-202.50.253.81-0202'
+  - '[604.3ms +/-979ms] 🇩🇪 Germany Frankfurt am Ma(…)'
+  - '[606.6ms +/-1039ms] 🇮🇹IT-202.50.253.54-0196'
+  - '[607.2ms +/-1033ms] 🇨🇭'
+  - '[615.2ms +/-1140ms] 🇩🇪'
+  - '[615.6ms +/-1037ms] Germany'
+  - '[616.4ms +/-1468ms] 🇺🇸US-149.40.57.133-0271'
+  - '[617.3ms +/-1013ms] AutoAiVPN3567026'
+  - '[622.0ms +/-1040ms] AutoAiVPN6308251'
+  - '[625.3ms +/-1034ms] AutoAiVPN3567022'
+  - '[628.9ms +/-1005ms] Rose | 🇳🇱 NL | SS | 809'
+  - '[634.1ms +/-1001ms] AutoAiVPN4441829'
+  - '[645.9ms +/-1238ms] Rose | 🇩🇪 DE | HYSTERIA2 (…)'
+  - '[652.7ms +/-619ms] 🇹🇼 🇨🇳 台湾 | TWN'
+  - '[658.2ms +/-1520ms] United'
+  - '[659.2ms +/-972ms] http-84.17.47.147'
+  - '[668.4ms +/-983ms] http-84.17.47.148'
+  - '[669.2ms +/-1091ms] Germany'
+  - '[670.4ms +/-1001ms] http-84.17.47.125'
+  - '[672.5ms +/-951ms] http-158.173.154.1'
+  - '[675.6ms +/-1090ms] United'
+  - '[688.3ms +/-1008ms] http-158.173.154.4'
+  - '[693.9ms +/-1284ms] AutoAiVPN4441812'
+  - '[695.7ms +/-955ms] Rose | 🇩🇪 DE | SS | 1626'
+  - '[701.9ms +/-1088ms] http-54.93.37.151'
+  - '[703.7ms +/-1295ms] 🇦🇹AT-152.53.1.57-0287'
+  - '[705.3ms +/-1060ms] http-158.173.154.5'
+  - '[707.7ms +/-1022ms] http-149.36.51.129'
+  - '[710.9ms +/-1246ms] AutoAiVPN3567024'
+  - '[713.4ms +/-1174ms] http-212.102.63.31'
+  - '[714.9ms +/-1629ms] United'
+  - 🇳🇱 [725.9ms +/-1153ms] 𔒰‎ ＳＥＧＡＲＯ
+  - '[735.6ms +/-1216ms] http-149.88.96.12'
+  - '[748.6ms +/-1231ms] 🇨🇭CH-23.166.88.127-0236'
+  - '[758.6ms +/-1250ms] http-149.36.50.1'
+  - '[766.1ms +/-1118ms] http-84.17.47.123'
+  - '[767.1ms +/-1125ms] http-84.17.47.124'
+  - '[771.9ms +/-1136ms] http-84.17.47.149'
+  - '[772.1ms +/-1009ms] Germany'
+  - '[795.9ms +/-1289ms] http-149.36.51.161'
+  - '[805.4ms +/-1330ms] http-152.233.16.174'
+  - '[867.0ms +/-1349ms] http-193.176.84.24'
+  - '[867.0ms +/-799ms] 🇹🇼_TW_台湾_IPV4'
+  - '[873.1ms +/-1571ms] http-146.70.123.98'
+  - '[877.7ms +/-1558ms] http-87.98.174.157'
+  - '[925.5ms +/-1451ms] http-87.120.103.242'
+  - '[995.9ms +/-1632ms] 🇿🇦ZA-102.133.165.160-0270'
+  - '[1035.7ms +/-1085ms] http-149.22.85.65'
+  - '[1314.0ms +/-2602ms] 🇿🇦ZA-102.37.156.224-0269'
+  - '[1723.9ms +/-4443ms] 𔒰‎ ＳＥＧＡＲＯ'
   url: https://www.gstatic.com/generate_204
   interval: 600
 - name: 其他
   type: url-test
   proxies:
-  - '[144.0ms +/-90ms] 🇨🇦 Montréal 1'
-  - '[213.8ms +/-553ms] http-172.64.69.89'
-  - '[224.8ms +/-564ms] http-172.64.68.89'
-  - '[270.6ms +/-645ms] United'
-  - '[275.9ms +/-711ms] United'
-  - '[277.8ms +/-676ms] United'
-  - '[290.8ms +/-670ms] [✅]'
-  - '[294.8ms +/-677ms] @V2rayNGVPN'
-  - '[295.2ms +/-690ms] United'
-  - '[297.4ms +/-682ms] 🇺🇸US-38.121.43.18-0209'
-  - '[302.3ms +/-707ms] 🇺🇸 Buffalo'
-  - '[304.9ms +/-720ms] [✅]'
-  - '[307.2ms +/-731ms] 🇺🇸US-162.251.62.31-0231'
-  - '[325.4ms +/-785ms] 🇺🇸 Miami 1'
-  - '[338.3ms +/-295ms] 🇳🇱 Amsterdam 2'
-  - '[352.9ms +/-894ms] http-198.44.157.19'
-  - '[357.2ms +/-886ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[358.9ms +/-873ms] United'
-  - '[364.3ms +/-933ms] United'
-  - '[369.9ms +/-913ms] 🇺🇸US-15.204.233.41-0280'
-  - '[371.2ms +/-907ms] 🇺🇸US-38.22.17.219-0220'
-  - '[376.4ms +/-974ms] 🇨🇦CA_3|238KB/s|M003-260806(…)'
-  - '[376.7ms +/-939ms] 🇺🇸US-149.40.57.133-0271'
-  - '[379.2ms +/-917ms] 🇺🇸US-38.121.43.231-0210'
-  - '[379.3ms +/-404ms] [✅]'
-  - '[385.9ms +/-951ms] [✅]'
-  - '[387.5ms +/-479ms] JP-014 Channel id: @Shadow(…)'
-  - '[400.0ms +/-1012ms] [✅]'
-  - '[436.9ms +/-892ms] United'
-  - '[441.7ms +/-1174ms] 🇨🇦 Beauharnois 1'
-  - '[450.0ms +/-774ms] 🇬🇧GB-82.38.31.187-0216'
-  - '[451.0ms +/-793ms] 🔒'
-  - '[453.7ms +/-765ms] 🇬🇧GB-82.38.31.47-0257'
-  - '[472.9ms +/-909ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[475.8ms +/-814ms] 🇬🇧GB-82.38.31.191-0184'
-  - '[482.3ms +/-775ms] Rose | 🇳🇱 NL | SS | 407'
-  - '[494.8ms +/-932ms] 🇬🇧GB-82.38.31.216-0197'
-  - '[498.7ms +/-888ms] AutoAiVPN6308251'
-  - '[500.0ms +/-1112ms] http-38.95.111.226'
-  - '[502.1ms +/-837ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[503.3ms +/-990ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[503.4ms +/-903ms] 🇮🇹IT-202.50.253.45-0213'
-  - '[506.3ms +/-932ms] AutoAiVPN3567026'
-  - '[507.5ms +/-964ms] 🛡️+Белый+список+РФ+#04+•+H(…)'
-  - '[512.0ms +/-941ms] 🇮🇹IT-202.50.253.27-0191'
-  - '[512.8ms +/-934ms] 🇮🇹IT-202.50.253.63-0195'
-  - '[513.8ms +/-950ms] 🇮🇹IT-202.50.253.72-0198'
-  - '[514.0ms +/-979ms] 🇬🇧GB-82.38.31.180-0194'
-  - '[514.2ms +/-928ms] 🇮🇹IT-202.50.253.99-0186'
-  - '[515.4ms +/-948ms] 🇮🇹IT-202.50.253.18-0183'
-  - '[515.9ms +/-928ms] 🇮🇹IT-202.50.253.90-0175'
-  - '[516.4ms +/-488ms] 🇸🇬SG-149.88.106.74-0242'
-  - '[517.8ms +/-963ms] 🇮🇹IT-202.50.253.36-0177'
-  - '[519.6ms +/-1041ms] 🇦🇪AE-151.241.19.36-0171'
-  - '[524.0ms +/-961ms] 🇮🇹IT-202.50.253.81-0202'
-  - '[538.5ms +/-866ms] http-84.17.47.147'
-  - '[547.2ms +/-859ms] http-149.36.50.1'
-  - '[553.0ms +/-1142ms] 🇦🇪AE-151.241.19.29-0172'
-  - '[558.0ms +/-925ms] http-212.102.63.31'
-  - '[559.8ms +/-862ms] http-158.173.154.5'
-  - '[569.9ms +/-824ms] http-158.173.154.4'
-  - '[596.5ms +/-1138ms] 🇦🇹AT-152.53.1.57-0287'
-  - '[599.2ms +/-1222ms] AutoAiVPN3567024'
-  - '[605.6ms +/-1072ms] http-149.36.51.129'
-  - '[606.1ms +/-1262ms] 🇫🇷'
-  - '[610.3ms +/-1208ms] 🇨🇭'
-  - '[627.7ms +/-1090ms] http-84.17.47.123'
-  - '[633.2ms +/-1059ms] http-152.233.16.174'
-  - '[647.5ms +/-1144ms] http-84.17.47.124'
-  - '[664.4ms +/-1245ms] http-84.17.47.149'
-  - '[666.0ms +/-932ms] 🇸🇬SG-149.88.107.47-0238'
-  - '[679.3ms +/-1301ms] http-84.17.47.125'
-  - '[684.0ms +/-1481ms] 𔒰‎ ＳＥＧＡＲＯ'
-  - '[724.7ms +/-1173ms] http-193.176.84.26'
-  - '[735.1ms +/-1188ms] http-193.176.84.36'
-  - '[749.6ms +/-1242ms] http-193.176.84.27'
-  - '[773.5ms +/-1313ms] http-193.176.84.34'
-  - '[775.0ms +/-1114ms] http-193.176.84.25'
-  - '[782.4ms +/-1324ms] http-193.176.84.24'
-  - '[802.5ms +/-1426ms] http-87.120.103.242'
-  - '[810.2ms +/-1490ms] http-109.204.88.17'
-  - '[820.8ms +/-1466ms] http-193.176.84.40'
-  - '[825.1ms +/-1460ms] http-193.176.84.31'
-  url: https://www.gstatic.com/generate_204
-  interval: 600
-- name: 🇳🇱 荷兰
-  type: url-test
-  proxies:
-  - 🇳🇱 [579.0ms +/-1151ms] 𔒰‎ ＳＥＧＡＲＯ
-  - 🇳🇱 [654.7ms +/-1165ms] 🇬🇧GB-82.38.31.206-0212
+  - '[216.5ms +/-496ms] http-172.64.68.89'
+  - '[221.4ms +/-534ms] http-172.64.69.89'
+  - '[294.8ms +/-602ms] http-45.150.164.18'
+  - '[369.3ms +/-551ms] 🇯🇵 Tokyo 4'
+  - '[407.1ms +/-687ms] United'
+  - '[408.2ms +/-687ms] United'
+  - '[410.3ms +/-736ms] 🇺🇸 Buffalo'
+  - '[416.8ms +/-845ms] 🇨🇦CA_3|238KB/s|M003-260806(…)'
+  - '[421.2ms +/-862ms] 🇺🇸'
+  - '[448.3ms +/-920ms] United'
+  - '[461.2ms +/-398ms] 🇭🇰_HK_香港_IPV4'
+  - '[490.7ms +/-1126ms] United'
+  - '[504.9ms +/-585ms] 台湾3|@ripaojiedian'
+  - '[516.1ms +/-1045ms] United'
+  - '[516.6ms +/-973ms] http-149.88.21.129'
+  - '[516.9ms +/-380ms] 🇹🇼6@exclavevpn'
+  - '[519.9ms +/-1159ms] 🇨🇦 Beauharnois 1'
+  - '[520.2ms +/-643ms] 🇸🇬SG-149.88.107.74-0227'
+  - '[520.7ms +/-1358ms] ✅95@oneclickvpnkeys'
+  - '[590.1ms +/-996ms] 🇮🇹IT-202.50.253.27-0191'
+  - '[591.4ms +/-1019ms] AutoAiVPN3567010'
+  - '[592.2ms +/-1004ms] 🇮🇹IT-202.50.253.99-0186'
+  - '[592.9ms +/-1032ms] Germany'
+  - '[593.3ms +/-1000ms] 🇮🇹IT-202.50.253.90-0175'
+  - '[593.7ms +/-1007ms] 🇮🇹IT-202.50.253.63-0195'
+  - '[594.1ms +/-1042ms] 🇩🇪 Frankfurt am Main 20'
+  - '[595.2ms +/-1022ms] 🇨🇭CH-186.190.215.251-0219'
+  - '[596.3ms +/-1010ms] 🇮🇹IT-202.50.253.45-0213'
+  - '[597.1ms +/-998ms] AutoAiVPN3567023'
+  - '[598.9ms +/-1023ms] 🇮🇹IT-202.50.253.72-0198'
+  - '[599.8ms +/-1012ms] 🇮🇹IT-202.50.253.18-0183'
+  - '[600.4ms +/-1029ms] 🇮🇹IT-202.50.253.36-0177'
+  - '[601.7ms +/-1030ms] 🇮🇹IT-202.50.253.81-0202'
+  - '[604.3ms +/-979ms] 🇩🇪 Germany Frankfurt am Ma(…)'
+  - '[606.6ms +/-1039ms] 🇮🇹IT-202.50.253.54-0196'
+  - '[607.2ms +/-1033ms] 🇨🇭'
+  - '[615.2ms +/-1140ms] 🇩🇪'
+  - '[615.6ms +/-1037ms] Germany'
+  - '[616.4ms +/-1468ms] 🇺🇸US-149.40.57.133-0271'
+  - '[617.3ms +/-1013ms] AutoAiVPN3567026'
+  - '[622.0ms +/-1040ms] AutoAiVPN6308251'
+  - '[625.3ms +/-1034ms] AutoAiVPN3567022'
+  - '[628.9ms +/-1005ms] Rose | 🇳🇱 NL | SS | 809'
+  - '[634.1ms +/-1001ms] AutoAiVPN4441829'
+  - '[645.9ms +/-1238ms] Rose | 🇩🇪 DE | HYSTERIA2 (…)'
+  - '[652.7ms +/-619ms] 🇹🇼 🇨🇳 台湾 | TWN'
+  - '[658.2ms +/-1520ms] United'
+  - '[659.2ms +/-972ms] http-84.17.47.147'
+  - '[668.4ms +/-983ms] http-84.17.47.148'
+  - '[669.2ms +/-1091ms] Germany'
+  - '[670.4ms +/-1001ms] http-84.17.47.125'
+  - '[672.5ms +/-951ms] http-158.173.154.1'
+  - '[675.6ms +/-1090ms] United'
+  - '[688.3ms +/-1008ms] http-158.173.154.4'
+  - '[693.9ms +/-1284ms] AutoAiVPN4441812'
+  - '[695.7ms +/-955ms] Rose | 🇩🇪 DE | SS | 1626'
+  - '[701.9ms +/-1088ms] http-54.93.37.151'
+  - '[703.7ms +/-1295ms] 🇦🇹AT-152.53.1.57-0287'
+  - '[705.3ms +/-1060ms] http-158.173.154.5'
+  - '[707.7ms +/-1022ms] http-149.36.51.129'
+  - '[710.9ms +/-1246ms] AutoAiVPN3567024'
+  - '[713.4ms +/-1174ms] http-212.102.63.31'
+  - '[714.9ms +/-1629ms] United'
+  - '[735.6ms +/-1216ms] http-149.88.96.12'
+  - '[748.6ms +/-1231ms] 🇨🇭CH-23.166.88.127-0236'
+  - '[758.6ms +/-1250ms] http-149.36.50.1'
+  - '[766.1ms +/-1118ms] http-84.17.47.123'
+  - '[767.1ms +/-1125ms] http-84.17.47.124'
+  - '[771.9ms +/-1136ms] http-84.17.47.149'
+  - '[772.1ms +/-1009ms] Germany'
+  - '[795.9ms +/-1289ms] http-149.36.51.161'
+  - '[805.4ms +/-1330ms] http-152.233.16.174'
+  - '[867.0ms +/-1349ms] http-193.176.84.24'
+  - '[867.0ms +/-799ms] 🇹🇼_TW_台湾_IPV4'
+  - '[873.1ms +/-1571ms] http-146.70.123.98'
+  - '[877.7ms +/-1558ms] http-87.98.174.157'
+  - '[925.5ms +/-1451ms] http-87.120.103.242'
+  - '[995.9ms +/-1632ms] 🇿🇦ZA-102.133.165.160-0270'
+  - '[1035.7ms +/-1085ms] http-149.22.85.65'
+  - '[1314.0ms +/-2602ms] 🇿🇦ZA-102.37.156.224-0269'
+  - '[1723.9ms +/-4443ms] 𔒰‎ ＳＥＧＡＲＯ'
   url: https://www.gstatic.com/generate_204
   interval: 600
 - name: 🇺🇸 美国
   type: url-test
   proxies:
-  - 🇺🇸 [265.8ms +/-672ms] 🇺🇸US-198.98.53.130-0306
-  - 🇺🇸 [298.4ms +/-835ms] United
-  - 🇺🇸 [299.0ms +/-611ms] United
+  - 🇺🇸 [435.6ms +/-1019ms] United
+  - 🇺🇸 [490.5ms +/-1019ms] United
+  - 🇺🇸 [542.9ms +/-1241ms] United
   url: https://www.gstatic.com/generate_204
   interval: 600
 dns:
