@@ -1,6 +1,6 @@
 # AutoNodes 每日报告
 
-生成时间：2026-12-07 07:03:52
+生成时间：2026-12-08 01:40:03
 
 ## 摘要
 
@@ -11,79 +11,75 @@
 | 健康源数量 | 86/108 |
 | 清理建议：禁用/降权 | 20/0 |
 | 清理建议：优先/观察 | 2/86 |
-| 原始节点数 | 124255 |
-| 去重后节点数 | 58773 |
+| 原始节点数 | 124314 |
+| 去重后节点数 | 59303 |
 | TCP 可达数 | 3000 |
-| 真测通过数 | 68 |
-| verified 输出数 | 68 |
-| global 输出数 | 70 |
-| all 输出数 | 58773 |
+| 真测通过数 | 114 |
+| verified 输出数 | 114 |
+| global 输出数 | 114 |
+| all 输出数 | 59303 |
 | all 输出模式 | full |
 
 ## 阶段耗时
 
 | 阶段 | 秒 |
 | --- | --- |
-| china_check | 30.1 |
-| fetch | 5.0 |
-| generate | 18.5 |
-| geo | 1.7 |
-| probe | 89.8 |
-| real_test | 58.2 |
-| tcp | 205.7 |
-| write_verified | 0.0 |
+| china_check | 31.0 |
+| fetch | 8.3 |
+| generate | 30.8 |
+| geo | 1.6 |
+| probe | 108.3 |
+| real_test | 53.2 |
+| tcp | 196.5 |
+| write_verified | 0.1 |
 
 ## 协议通过率
 
 | 协议 | 已测 | 通过 | 失败 | 通过率 |
 | --- | --- | --- | --- | --- |
-| anytls | 7 | 7 | 0 | 100.0% |
-| http | 23 | 22 | 1 | 95.7% |
-| hysteria2 | 12 | 12 | 0 | 100.0% |
-| shadowsocks | 311 | 253 | 58 | 81.4% |
-| socks | 2 | 2 | 0 | 100.0% |
-| trojan | 1 | 1 | 0 | 100.0% |
+| anytls | 1 | 1 | 0 | 100.0% |
+| http | 34 | 33 | 1 | 97.1% |
+| hysteria2 | 16 | 16 | 0 | 100.0% |
+| shadowsocks | 332 | 306 | 26 | 92.2% |
+| trojan | 5 | 4 | 1 | 80.0% |
 | vless | 1 | 0 | 1 | 0.0% |
 
 ## 主要真测错误
 
 | 错误 | 数量 |
 | --- | --- |
-| test_one_timeout:15.0s | 39 |
-| 204:ClientOSError | 4 |
-| speed:status | 4 |
-| 204:TimeoutError | 3 |
-| cn-block:ClientOSError | 2 |
-| cn-block:TimeoutError | 2 |
-| speed:TimeoutError | 2 |
-| 204:ProxyError | 2 |
+| test_one_timeout:15.0s | 22 |
+| speed:TimeoutError | 3 |
 | geo:ClientOSError | 1 |
-| geo:TimeoutError | 1 |
+| 204:ClientOSError | 1 |
+| cn-block:ClientOSError | 1 |
+| speed:ClientOSError | 1 |
 
 ## TCP 预筛选错误
 
 | 错误 | 数量 |
 | --- | --- |
-| TimeoutError | 16205 |
-| ConnectionRefusedError | 2522 |
-| gaierror | 682 |
-| OSError | 330 |
-| SSRFBlocked | 6 |
+| TimeoutError | 15593 |
+| ConnectionRefusedError | 2640 |
+| gaierror | 950 |
+| OSError | 332 |
+| SSRFBlocked | 7 |
+| ConnectionResetError | 1 |
 
 ## 高评分订阅源
 
 | 订阅源 | 评分 | 建议 | 已测 | 通过率 | 解析数 |
 | --- | --- | --- | --- | --- | --- |
-| ermaozi | 0.939 | prefer | 23 | 0.957 | 475 |
-| dragon | 0.897 | prefer | 325 | 0.818 | 44663 |
-| ripaojiedian-freenode | 0.478 | observe | 6 | 1.0 | 16 |
-| Au1rxx-base64 | 0.381 | observe | 2 | 1.0 | 1743 |
-| tg-oneclickvpnkeys | 0.259 | observe | 1 | 1.0 | 89 |
-| 10ium-ScrapeCategorize-Vless | 0.255 | observe | 0 | None | 4731 |
-| MatinGhanbari-all-sub | 0.255 | observe | 0 | None | 3997 |
-| SoliSpirit-all | 0.255 | observe | 0 | None | 12174 |
-| Surfboard-tg-mixed | 0.255 | observe | 0 | None | 8516 |
-| Surfboard-tg-vless | 0.255 | observe | 0 | None | 5418 |
+| dragon | 0.997 | prefer | 349 | 0.92 | 44663 |
+| ermaozi | 0.967 | prefer | 37 | 0.973 | 446 |
+| mheidari-all | 0.391 | observe | 2 | 1.0 | 15548 |
+| Surfboard-tg-mixed | 0.335 | observe | 1 | 1.0 | 8395 |
+| 10ium-ScrapeCategorize-Vless | 0.255 | observe | 0 | None | 4750 |
+| MatinGhanbari-all-sub | 0.255 | observe | 0 | None | 3999 |
+| SoliSpirit-all | 0.255 | observe | 0 | None | 12341 |
+| Surfboard-tg-vless | 0.255 | observe | 0 | None | 5364 |
+| barry-far-vless | 0.255 | observe | 0 | None | 5572 |
+| mahdibland-V2RayAggregator | 0.255 | observe | 0 | None | 4473 |
 
 ## 需关注订阅源
 
@@ -92,7 +88,7 @@
 | tg-LonUp_M | 0.025 | observe | 0 | None | 1 | 0 |
 | tg-golestan_vpn | 0.025 | observe | 0 | None | 1 | 0 |
 | Mr8AHAL | 0.175 | observe | 0 | None | 0 | 1 |
-| Pawdroid | 0.175 | observe | 0 | None | 0 | 12 |
+| Pawdroid | 0.175 | observe | 0 | None | 0 | 11 |
 | ninja-hy2 | 0.175 | observe | 0 | None | 0 | 3 |
 | ninja-tuic | 0.175 | observe | 0 | None | 0 | 1 |
 | tg-Ahmedhamoomi_Servers | 0.175 | observe | 0 | None | 0 | 2 |
@@ -104,41 +100,40 @@
 
 | 分类 | 订阅源 | 评分 | 已测 | 通过率 | 连续死亡 | 原因 |
 | --- | --- | --- | --- | --- | --- | --- |
-| disable | tg-Letiranbreath | 0.0 | 0 | None | 490 | 连续死亡次数 >= 2 |
-| disable | snakem982 | 0.0 | 0 | None | 485 | 连续死亡次数 >= 2 |
-| disable | tg-ernoxin_shop | 0.0 | 0 | None | 368 | 连续死亡次数 >= 2 |
-| disable | abc-configs-readme-latest30 | 0.0 | 0 | None | 346 | 连续死亡次数 >= 2 |
-| disable | tg-abc_configs | 0.0 | 0 | None | 345 | 连续死亡次数 >= 2 |
-| disable | tg-Parsashonam | 0.0 | 0 | None | 337 | 连续死亡次数 >= 2 |
-| disable | nscl5-all | 0.0 | 0 | None | 315 | 连续死亡次数 >= 2 |
-| disable | mfuu-v2ray | 0.0 | 0 | None | 310 | 连续死亡次数 >= 2 |
-| disable | tg-CaV2ray | 0.0 | 0 | None | 234 | 连续死亡次数 >= 2 |
-| disable | tg-AzadNet | 0.0 | 0 | None | 221 | 连续死亡次数 >= 2 |
+| disable | tg-Letiranbreath | 0.0 | 0 | None | 491 | 连续死亡次数 >= 2 |
+| disable | snakem982 | 0.0 | 0 | None | 486 | 连续死亡次数 >= 2 |
+| disable | tg-ernoxin_shop | 0.0 | 0 | None | 369 | 连续死亡次数 >= 2 |
+| disable | abc-configs-readme-latest30 | 0.0 | 0 | None | 347 | 连续死亡次数 >= 2 |
+| disable | tg-abc_configs | 0.0 | 0 | None | 346 | 连续死亡次数 >= 2 |
+| disable | tg-Parsashonam | 0.0 | 0 | None | 338 | 连续死亡次数 >= 2 |
+| disable | nscl5-all | 0.0 | 0 | None | 316 | 连续死亡次数 >= 2 |
+| disable | mfuu-v2ray | 0.0 | 0 | None | 311 | 连续死亡次数 >= 2 |
+| disable | tg-CaV2ray | 0.0 | 0 | None | 235 | 连续死亡次数 >= 2 |
+| disable | tg-AzadNet | 0.0 | 0 | None | 222 | 连续死亡次数 >= 2 |
 
 ## 真测通过率较低的订阅源
 
 | 订阅源 | 通过率 | 通过 | 失败 | 已测 |
 | --- | --- | --- | --- | --- |
-| dragon | 0.818 | 266 | 59 | 325 |
-| ermaozi | 0.957 | 22 | 1 | 23 |
-| tg-oneclickvpnkeys | 1.0 | 1 | 0 | 1 |
-| Au1rxx-base64 | 1.0 | 2 | 0 | 2 |
-| ripaojiedian-freenode | 1.0 | 6 | 0 | 6 |
+| dragon | 0.92 | 321 | 28 | 349 |
+| ermaozi | 0.973 | 36 | 1 | 37 |
+| Surfboard-tg-mixed | 1.0 | 1 | 0 | 1 |
+| mheidari-all | 1.0 | 2 | 0 | 2 |
 
 ## 解析节点数较高的订阅源
 
 | 订阅源 | 节点数 | 是否正常 | 耗时 | 连续死亡 |
 | --- | --- | --- | --- | --- |
-| dragon | 44663 | yes | 4.35 | 0 |
-| mheidari-all | 15217 | yes | 3.26 | 0 |
-| SoliSpirit-all | 12174 | yes | 2.27 | 0 |
-| Surfboard-tg-mixed | 8516 | yes | 2.14 | 0 |
-| xiaoji235-airport-v2ray-all | 6752 | yes | 1.58 | 0 |
-| barry-far-vless | 5629 | yes | 0.39 | 0 |
-| Surfboard-tg-vless | 5418 | yes | 2.25 | 0 |
-| 10ium-ScrapeCategorize-Vless | 4731 | yes | 1.03 | 0 |
-| mahdibland-V2RayAggregator | 4473 | yes | 1.68 | 0 |
-| MatinGhanbari-all-sub | 3997 | yes | 0.88 | 0 |
+| dragon | 44663 | yes | 7.73 | 0 |
+| mheidari-all | 15548 | yes | 5.91 | 0 |
+| SoliSpirit-all | 12341 | yes | 3.42 | 0 |
+| Surfboard-tg-mixed | 8395 | yes | 3.97 | 0 |
+| xiaoji235-airport-v2ray-all | 6752 | yes | 2.41 | 0 |
+| barry-far-vless | 5572 | yes | 1.27 | 0 |
+| Surfboard-tg-vless | 5364 | yes | 3.48 | 0 |
+| 10ium-ScrapeCategorize-Vless | 4750 | yes | 2.51 | 0 |
+| mahdibland-V2RayAggregator | 4473 | yes | 3.07 | 0 |
+| MatinGhanbari-all-sub | 3999 | yes | 1.08 | 0 |
 
 ## 趋势报警
 
@@ -154,8 +149,8 @@
 ### 真测错误报警
 | 错误 | 数量 |
 | --- | --- |
-| test_one_timeout | 39 |
-| 204 | 9 |
-| speed | 6 |
-| cn-block | 4 |
-| geo | 2 |
+| test_one_timeout | 22 |
+| speed | 4 |
+| geo | 1 |
+| 204 | 1 |
+| cn-block | 1 |
